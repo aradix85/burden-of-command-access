@@ -1,0 +1,20 @@
+{
+  "names": {
+    "YourWorldButton1": "Paper 1",
+    "YourWorldButton2": "Paper 2",
+    "YourWorldButton3": "Paper 3",
+    "YourWorldButton4": "Paper 4",
+    "YourWorldButton5": "Paper 5",
+    "MvPlayerRoundButton": "End the round",
+    "AidHelpButton": "Help",
+    "MainPortraitNameInputField": "Name"
+  },
+  "hidden": ["ScrollUpButton", "ScrollDownButton", "VolumeSliderOnlyWidget", "VolumeSliderHandle"],
+  "texts": ["LoadTitleRootSprite", "LastPickMsg", "PickDifficultyLevelsTitleBarSprite",
+            "PickDifficultyLevelHelpMessage", "MainInterTitleBarSprite", "TurnStatusDisplayButton",
+            "ImageSeenTitleSprite", "ImagesSeenTitleSprite"],
+  "pages": {"next page": "TopicNavNextButton", "previous page": "TopicNavPriorButton"},
+  "back": ["MainMenuCancelPickListFileButton", "CancelButton", "CreditsDoneButton", "TopicsDoneButton",
+           "ReturnToGameButton", "CancelChangingDifficultyButton", "AidCancelButton",
+           "CharacterSheetCancelEditButton", "CharacterSheetExitViewButton"]
+}

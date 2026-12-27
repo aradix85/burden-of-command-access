@@ -1,0 +1,7 @@
+{
+  "mode": "single-mod",
+  "mod": "burden-of-command-access",
+  "title": "Burden of Command Access",
+  "registries": ["github:aradix85/burden-of-command-access"],
+  "lockRegistries": true
+}

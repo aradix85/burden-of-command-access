@@ -1,0 +1,46 @@
+"""Standalone test of the speech layer. It announces itself; you need not read along.
+
+    py -3.12 tools\\hear_speech.py
+
+Three rounds, each testing exactly one thing: 1 queue, 2 replace, 3 braille. It talks, so it is
+run by hand and is not a pytest test.
+"""
+import os
+import sys
+import time
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'mod'))
+import speech
+
+COUNT = 'one, two, three, four, five, six, seven, eight, nine, ten.'
+
+print('nvda reachable:', speech.nvda_running())
+
+speech.output('Round one, queue. The message joins the back of the line, so the count runs all '
+              'the way to the end first.')
+time.sleep(9)
+speech.output(COUNT, speech.QUEUE)
+time.sleep(2)
+speech.output('Message of round one.', speech.QUEUE)
+time.sleep(10)
+
+speech.output('Round two, replace. The message throws the count away. You hear the count break '
+              'off and it does not come back.')
+time.sleep(9)
+speech.output(COUNT, speech.QUEUE)
+time.sleep(2)
+speech.output('Message of round two.', speech.REPLACE)
+time.sleep(6)
+
+speech.output('Round three, braille. Three lines follow with four counts between them. Every line '
+              'reaches the braille display with exactly the words you hear.')
+time.sleep(11)
+speech.output('Line one.', speech.QUEUE)
+time.sleep(4)
+speech.output('Line two.', speech.QUEUE)
+time.sleep(4)
+speech.output('Line three, end.', speech.QUEUE)
+time.sleep(4)
+
+speech.output('End of the test.', speech.QUEUE)
+print('test finished without an error code')

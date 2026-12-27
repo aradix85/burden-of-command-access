@@ -1,0 +1,1304 @@
+{
+ "names": {
+  "AidedSprite.show_p": {
+   "portrait_sprite:<module>.AidedSprite.show_p": "6fd88ecfb309961c"
+  },
+  "BOC.setup": {
+   "boc:<module>.BOC.setup": "143850569e4a03a5"
+  },
+  "BOC.teardown": {
+   "boc:<module>.BOC.teardown": "4f0ba0a36dfaa2a6"
+  },
+  "ButtonMixIn.process_MouseLeftButtonUpEveI": {
+   "widgets:<module>.ButtonMixIn.process_MouseLeftButtonUpEveI": "e00c4cb16bcb6c37"
+  },
+  "CharacterSheetMediumPortraitSprite.turn_on_selected": {
+   "character_sheet:<module>.CharacterSheetMediumPortraitSprite.turn_on_selected": "ea717bab6897fbb6"
+  },
+  "ChoiceCommand.choose_choice": {
+   "story_ink:<module>.ChoiceCommand.choose_choice": "b456ac65c14dad93"
+  },
+  "ChoiceModalControllerMap.process_choice_n": {
+   "story_ink:<module>.ChoiceModalControllerMap.process_choice_n": "6f6c1b7302d6efb8"
+  },
+  "CombatConditionsCol.__init__": {
+   "bannersprite:<module>.CombatConditionsCol.__init__": "fa8b700352541dbf"
+  },
+  "ContinueYourJourneyButton.gen_image_filename": {
+   "pl_main_inter_scenario_view:<module>.ContinueYourJourneyButton.gen_image_filename": "23b80f94033d1257"
+  },
+  "Controller.get_active_ControllerMapI": {
+   "controller:<module>.Controller.get_active_ControllerMapI": "8b8081876f54a97e"
+  },
+  "DamageHeaderCombatDisplaySprite.gen_val_txt": {
+   "combat_display_and_hud:<module>.DamageHeaderCombatDisplaySprite.gen_val_txt": "eb5bfbdc5ee564f3"
+  },
+  "DelayedSpriteEvent.GDI_process": {
+   "event:<module>.DelayedSpriteEvent.GDI_process": "a1e91a700168eb3d"
+  },
+  "DialogBox.do_action": {
+   "modal_interface:<module>.DialogBox.do_action": "7979c6800978d234"
+  },
+  "DialogBox.gen_and_prep_ChoicesColI": {
+   "modal_interface:<module>.DialogBox.gen_and_prep_ChoicesColI": "14ccff2643997e37"
+  },
+  "DrawPad.update_moused_over_SpriteI": {
+   "drawpad:<module>.DrawPad.update_moused_over_SpriteI": "327a360e4fc6931a"
+  },
+  "FontSprite.get_txt": {
+   "font_and_backdrop_sprite:<module>.FontSprite.get_txt": "50684e41208e696d"
+  },
+  "GT_AbortRetryIgnore.__init__": {
+   "tkinter_gui:<module>.GT_AbortRetryIgnore.__init__": "e7f9686d198da360"
+  },
+  "GT_MessageBox.__init__": {
+   "tkinter_gui:<module>.GT_MessageBox.__init__": "6755d883e601956c"
+  },
+  "GT_OKBox.__init__": {
+   "tkinter_gui:<module>.GT_OKBox.__init__": "a912ea78b37d92f5"
+  },
+  "GT_YesNoBox.__init__": {
+   "tkinter_gui:<module>.GT_YesNoBox.__init__": "82388425ee6b0d0b"
+  },
+  "GUII_locked_p": {
+   "drawpad:<module>.DrawPad.GUII_locked_p": "c799524ce383ae51",
+   "gameenginepart:<module>.GameEnginePart.GUII_locked_p": "c799524ce383ae51"
+  },
+  "GameCommand.choose_choice": {
+   "story_ink:<module>.GameCommand.choose_choice": "6d13780bca575c49"
+  },
+  "GameDisplay.draw_MsgI_early_to_GDI": {
+   "gamedisplay:<module>.GameDisplay.draw_MsgI_early_to_GDI": "0c22203985000a11"
+  },
+  "GameDisplay.get_ViewIs": {
+   "gamedisplay:<module>.GameDisplay.get_ViewIs": "c0fba36e3e983333"
+  },
+  "GameEngineListener.notify": {
+   "gameenginepart:<module>.GameEngineListener.notify": "98811638cbd65db1"
+  },
+  "GameSprite.gen_disabled_txt": {
+   "gamesprite:<module>.GameSprite.gen_disabled_txt": "da37c660ce97c6a5"
+  },
+  "GameSprite.get_image_folder_path": {
+   "gamesprite:<module>.GameSprite.get_image_folder_path": "49257093fc7e7971"
+  },
+  "GameSprite.process_MouseLeftButtonDownEveI": {
+   "gamesprite:<module>.GameSprite.process_MouseLeftButtonDownEveI": "e03b946db9374e2b"
+  },
+  "Hex.add_ArrowSpriteI": {
+   "hex:<module>.Hex.add_ArrowSpriteI": "695481f44e092964"
+  },
+  "HexSprite.process_mouse_over": {
+   "hexsprite:<module>.HexSprite.process_mouse_over": "34c6defab6448697"
+  },
+  "LOS_clear_p": {
+   "concept_plan_combat:<module>.UnitsAttackRootC.LOS_clear_p": "555184ad24fde877",
+   "concept_plan_combat:<module>.UnitsOutOfActionShockAttack.LOS_clear_p": "1bb147be9669e8d1",
+   "hex:<module>.Hex.LOS_clear_p": "fcf8c5114fff6e2f",
+   "map:<module>.Map.LOS_clear_p": "ed6688fedb2d8394",
+   "pl_concept_plan:<module>.BatteryBarrageC.LOS_clear_p": "43ec28190b78e8b8",
+   "pl_concept_plan:<module>.UnitsBarrageC.LOS_clear_p": "1bb147be9669e8d1",
+   "unit:<module>.Unit.LOS_clear_p": "880eb94903f316e1",
+   "unitsprite:<module>.UnitSprite.LOS_clear_p": "9083d77f8b6d8994"
+  },
+  "LdrI_p": {
+   "aid_view:<module>.AidEditRootWidget.LdrI_p": "69aecaa8262bea07",
+   "unit:<module>.Unit.LdrI_p": "0c7735d5177fa273"
+  },
+  "MCMessageSprite.get_USI": {
+   "messagesprite_unit:<module>.MCMessageSprite.get_USI": "6acb5f2118d83214"
+  },
+  "MapView.chk_GUII_locked_on_click_and_warn_p": {
+   "mapview:<module>.MapView.chk_GUII_locked_on_click_and_warn_p": "2d02f30a332574cc"
+  },
+  "MapView.get_HSI_from_OffScrnI_xy": {
+   "mapview:<module>.MapView.get_HSI_from_OffScrnI_xy": "f4bf88d4bcd3c7cc"
+  },
+  "MapView.process_MouseRightButtonUpEveI": {
+   "mapview:<module>.MapView.process_MouseRightButtonUpEveI": "3c9ee08d5ea65ced"
+  },
+  "MapView.process_UnitActionCommitEveI": {
+   "mapview:<module>.MapView.process_UnitActionCommitEveI": "f0cdb37267ee82d4"
+  },
+  "MapView.process_mouse_over": {
+   "mapview:<module>.MapView.process_mouse_over": "c56667e5bd6e8303"
+  },
+  "MapView.set_waypoint": {
+   "mapview:<module>.MapView.set_waypoint": "6be6f59de0842261"
+  },
+  "MessageBoxCommand.gen_MessageBoxI": {
+   "story_ink:<module>.MessageBoxCommand.gen_MessageBoxI": "c8baa9004c72265d"
+  },
+  "MessageOverUnitSprite.get_UnitI": {
+   "messagesprite_unit:<module>.MessageOverUnitSprite.get_UnitI": "c7521a57c1b2ed9c"
+  },
+  "MessageSprite.__init__": {
+   "messagesprite:<module>.MessageSprite.__init__": "a465537c008628ab"
+  },
+  "MessageSprite.get_txt": {
+   "messagesprite:<module>.MessageSprite.get_txt": "2fbfec9e22da442b"
+  },
+  "ModalCommandImageTextBoxSprite.add_StoryPortraitI": {
+   "story_ink:<module>.ModalCommandImageTextBoxSprite.add_StoryPortraitI": "b9bb888b7e088d82"
+  },
+  "ModalInterface.__init__": {
+   "modal_interface:<module>.ModalInterface.__init__": "f27a427df6868c80"
+  },
+  "ModalInterface.die": {
+   "modal_interface:<module>.ModalInterface.die": "5ceddfb10c7ad94f"
+  },
+  "ModalInterface.get_ControllerMapI": {
+   "modal_interface:<module>.ModalInterface.get_ControllerMapI": "374c58af238d4f8f"
+  },
+  "ModalInterface.update_title": {
+   "modal_interface:<module>.ModalInterface.update_title": "04496e3e352f3b94"
+  },
+  "ModalInterface.update_txt": {
+   "modal_interface:<module>.ModalInterface.update_txt": "e485e3e83dd60446"
+  },
+  "MovingIconSprite.show_p": {
+   "pl_unitsprite:<module>.MovingIconSprite.show_p": "e4487f80c8781318"
+  },
+  "NonHexArrowCommand.execute": {
+   "story_ink:<module>.NonHexArrowCommand.execute": "0284dc3a80815a5e"
+  },
+  "NonHexArrowCommandMixIn.cleanup_args": {
+   "story_ink:<module>.NonHexArrowCommandMixIn.cleanup_args": "38f8d50333b7c1a1"
+  },
+  "NuMoraleStateSprite.get_USI": {
+   "messagesprite_unit_attrs:<module>.NuMoraleStateSprite.get_USI": "359e03fdeccb5e99"
+  },
+  "ObserverI_identified_p": {
+   "bannersprite:<module>.BannerSprite.ObserverI_identified_p": "14950d2bf6a5f911",
+   "bannersprite:<module>.InsigniaSprite.ObserverI_identified_p": "8f776752c1222ac4",
+   "bannersprite:<module>.UnitStatusSpriteMixIn.ObserverI_identified_p": "14950d2bf6a5f911",
+   "combat_display_and_hud:<module>.UnitStatsCard.ObserverI_identified_p": "14950d2bf6a5f911",
+   "pl_unitsprite:<module>.MovingIconSprite.ObserverI_identified_p": "14950d2bf6a5f911",
+   "portrait_sprite:<module>.PortraitSpriteMixIn.ObserverI_identified_p": "f4cd0b31fd2e5fa8",
+   "unit_fow:<module>.UnitFowMixIn.ObserverI_identified_p": "14950d2bf6a5f911",
+   "unitsprite:<module>.UnitSprite.ObserverI_identified_p": "71509aa858567660"
+  },
+  "ObserverI_revealed_p": {
+   "bannersprite:<module>.BannerSprite.ObserverI_revealed_p": "c55995995ca50857",
+   "unit:<module>.Unit.ObserverI_revealed_p": "c55995995ca50857",
+   "unitsprite:<module>.UnitSprite.ObserverI_revealed_p": "1c9b2e7dc455a7d7"
+  },
+  "OffScrnI_xy_to_DisplayScrnI_xy": {
+   "gamedisplay:<module>.GameDisplay.OffScrnI_xy_to_DisplayScrnI_xy": "df52930ef83439cf",
+   "gamesprite:<module>.GameSprite.OffScrnI_xy_to_DisplayScrnI_xy": "9a181ceac6605074",
+   "view:<module>.View.OffScrnI_xy_to_DisplayScrnI_xy": "5d87f499e2be1c15"
+  },
+  "OnTheFlyDialogChoiceButton.do_action": {
+   "modal_interface:<module>.OnTheFlyDialogChoiceButton.do_action": "9aaf4e7c90d59ade"
+  },
+  "PLTacControllerMap.general_cancel": {
+   "pl_controller:<module>.PLTacControllerMap.general_cancel": "8772fce504bb1b00"
+  },
+  "PickMedallionInsigniaMixIn.turn_on_selected": {
+   "character_sheet:<module>.PickMedallionInsigniaMixIn.turn_on_selected": "024263bbf0cc6024"
+  },
+  "PickMixIn.find_selected_PickSpriteI": {
+   "character_sheet:<module>.PickMixIn.find_selected_PickSpriteI": "444c5e73b1b7cbf6"
+  },
+  "PortraitRootSprite.process_MouseLeftButtonUpEveI": {
+   "portrait_sprite:<module>.PortraitRootSprite.process_MouseLeftButtonUpEveI": "a750c73fe48f9477"
+  },
+  "SliderHandle.drag_by_mouse": {
+   "sliders:<module>.SliderHandle.drag_by_mouse": "fc8b08254d5d8f72"
+  },
+  "SpriteChainMixIn.inject_SpriteChainAddInI": {
+   "special_effects:<module>.SpriteChainMixIn.inject_SpriteChainAddInI": "2de72eeb568d22da"
+  },
+  "TextBox.update_caption": {
+   "modal_interface:<module>.TextBox.update_caption": "e949ea3645e0e436"
+  },
+  "TextBox.update_image": {
+   "modal_interface:<module>.TextBox.update_image": "0f662abd21a50a8a"
+  },
+  "TextInputField.process_keydown": {
+   "widgets:<module>.TextInputField.process_keydown": "c6e86675b2675017"
+  },
+  "TopicPickSprite.do_action": {
+   "topics_view:<module>.TopicPickSprite.do_action": "cdb4e229d357881d"
+  },
+  "UnitMindSetDiamondMouseOverBackdropSprite.gen_image_filename": {
+   "unit_mindsets_gui:<module>.UnitMindSetDiamondMouseOverBackdropSprite.gen_image_filename": "130fd555de23cbd1"
+  },
+  "UnitSprite.process_mouse_over": {
+   "unitsprite:<module>.UnitSprite.process_mouse_over": "7ab8108ad374a6d8"
+  },
+  "VCsButton_selected_p": {
+   "mapview:<module>.MapView.VCsButton_selected_p": "97d7989b0be3bea2"
+  },
+  "VideoSprite.__init__": {
+   "video_sprite:<module>.VideoSprite.__init__": "fbe9358c35262b98"
+  },
+  "VideoSprite.get_curr_ClosedCaptionI": {
+   "video_sprite:<module>.VideoSprite.get_curr_ClosedCaptionI": "4c56531702326db9"
+  },
+  "VideoSprite.paused_p": {
+   "video_sprite:<module>.VideoSprite.paused_p": "c5884395638f6266"
+  },
+  "VideoSprite.playing_p": {
+   "video_sprite:<module>.VideoSprite.playing_p": "fc07e9ffc56f13a8"
+  },
+  "VideoSprite.update_closed_captions": {
+   "video_sprite:<module>.VideoSprite.update_closed_captions": "912299dd26df6f87"
+  },
+  "_UnitChangeFacingEveEleC.ModelI_commit_the_req": {
+   "concept_plan:<module>._UnitChangeFacingEveEleC.ModelI_commit_the_req": "69f0e0634e84777d"
+  },
+  "_gen_and_set_auto_die_delay_ms": {
+   "gamesprite:<module>.GameSprite._gen_and_set_auto_die_delay_ms": "65a95726d453f558"
+  },
+  "activatable_p": {
+   "unit:<module>.Unit.activatable_p": "187789501acf8ab3",
+   "unitsprite:<module>.UnitSprite.activatable_p": "5a8b83fd0732ca2d"
+  },
+  "actor_p": {
+   "combat_display_and_hud:<module>.BootcampAttackHelpMessage.actor_p": "68c5460b571cba24",
+   "combat_display_and_hud:<module>.ComDispDonutSprite.actor_p": "e92840c3f2cfcd90",
+   "combat_display_and_hud:<module>.CombatDisplaySpriteMixIn.actor_p": "e92840c3f2cfcd90"
+  },
+  "allow_keys_p": {
+   "controller:<module>.ControllerMap.allow_keys_p": "98d37e0a7bdb55d3"
+  },
+  "any_selected_special_action_p": {
+   "mapview:<module>.MapView.any_selected_special_action_p": "830069cebb72d94c"
+  },
+  "assault_p": {
+   "combat:<module>.AttackObject.assault_p": "57493f7bc1a4b410",
+   "combat:<module>.AttackResult.assault_p": "498ea75cbde9b3af",
+   "combat_display_and_hud:<module>.CombatDisplaySpriteMixIn.assault_p": "0a367fbd9ddf6dd5",
+   "concept_plan:<module>.UnitsPlanC.assault_p": "593fd5ee0567e385",
+   "hard_damage:<module>.PenetrationChk.assault_p": "498ea75cbde9b3af",
+   "plan_event:<module>.UnitsPlanReqEvent.assault_p": "72b4040af6d964e7"
+  },
+  "bolstered_p": {
+   "unit:<module>.Unit.bolstered_p": "df4cac654ba49dac"
+  },
+  "build_CampaignI": {
+   "gameengine:<module>.GameEngine.build_CampaignI": "ff7e87d1416bbddd",
+   "scrollable_pick_lists:<module>.ScrollableFilePickList.build_CampaignI": "254ac7982a1ebba1",
+   "scrollable_pick_lists:<module>.ScrollableLoadCamPickList.build_CampaignI": "37fcc980e67f354f",
+   "scrollable_pick_lists:<module>.ScrollableLoadSaveGamePickList.build_CampaignI": "d23d602ac4f9ce85"
+  },
+  "calc_SurfaceI_group_draw_rect": {
+   "gamesprite:<module>.GameSprite.calc_SurfaceI_group_draw_rect": "e1055b5d7e4fea2d",
+   "mousecursorsprite:<module>.MouseCursorSprite.calc_SurfaceI_group_draw_rect": "e73b7a621ace7154"
+  },
+  "calc_bestpath": {
+   "map:<module>.Map.calc_bestpath": "85a1ccd8789f394b"
+  },
+  "calc_estimated_DamageEveIs": {
+   "concept_plan:<module>.UnitsPlanC.calc_estimated_DamageEveIs": "3cb6000953c4a078",
+   "concept_plan_combat:<module>.UnitsAttackPreMixIn.calc_estimated_DamageEveIs": "47be8b63e9d8afb6",
+   "concept_plan_combat:<module>.UnitsOpFireAtMovingReactiveC.calc_estimated_DamageEveIs": "4c04200a42c0545d",
+   "pl_concept_plan:<module>.BeneLdrPlanRootC.calc_estimated_DamageEveIs": "f8e2fcfd1755729b"
+  },
+  "calc_hex_dist": {
+   "map:<module>.Map.calc_hex_dist": "b3fd484f664d6e30",
+   "mapview:<module>.MapView.calc_hex_dist": "fd85097b8628739b",
+   "unit:<module>.Unit.calc_hex_dist": "d5dd0c231077b5a9"
+  },
+  "calc_net_change_val": {
+   "event:<module>.ModelObjAttrChangeEvent.calc_net_change_val": "0abc2285a6501fad",
+   "messagesprite_unit_attrs:<module>.UnitAttrCascadeSprite.calc_net_change_val": "677d4945057ca93a",
+   "messagesprite_unit_attrs:<module>.UnitAttrChangeSprite.calc_net_change_val": "677d4945057ca93a"
+  },
+  "calc_reachable_HexIs": {
+   "map:<module>.Map.calc_reachable_HexIs": "59881b030197f02d"
+  },
+  "calc_revealed_EnemyIs": {
+   "player:<module>.Player.calc_revealed_EnemyIs": "503a2259352da42b",
+   "unit_fow:<module>.UnitFowMixIn.calc_revealed_EnemyIs": "8e05be2493e5361a"
+  },
+  "calc_shootable_HexIs_for_grp": {
+   "map:<module>.Map.calc_shootable_HexIs_for_grp": "31ae60679c2af58b"
+  },
+  "calc_status_txt": {
+   "portrait_sprite:<module>.PointLdrSmallPortraitSprite.calc_status_txt": "ffb0cdb63761ba3c"
+  },
+  "calc_time_elapsed_seconds": {
+   "video_sprite:<module>.VideoSprite.calc_time_elapsed_seconds": "d5102815c4d1f715"
+  },
+  "calc_visible_enemy_HexIs": {
+   "map:<module>.Map.calc_visible_enemy_HexIs": "1dce3048e065383d"
+  },
+  "change_InterfaceI": {
+   "gameengine:<module>.GameEngine.change_InterfaceI": "8f9eaf028b5f97f2",
+   "scrollable_pick_lists:<module>.ScrollableFilePickList.change_InterfaceI": "488dae4cb42fb969"
+  },
+  "chk_MCI_show_action_icon_and_probability": {
+   "concept_plan:<module>.UnitsPlanC.chk_MCI_show_action_icon_and_probability": "a4aa3912bc9cd288",
+   "unitsprite:<module>.UnitSpecialActionButton.chk_MCI_show_action_icon_and_probability": "7a08a8926113dc73",
+   "unitsprite:<module>.UnitSprite.chk_MCI_show_action_icon_and_probability": "3a8127bf159646b5"
+  },
+  "cleanup_HUDI": {
+   "mapview:<module>.MapView.cleanup_HUDI": "edddeef20160e8bf"
+  },
+  "cleanup_after_mouse_over": {
+   "combat_display_and_hud:<module>.AssessInteractionHUD.cleanup_after_mouse_over": "55dd971ac1d1ae17",
+   "combat_display_and_hud:<module>.BolsterInteractionHUD.cleanup_after_mouse_over": "f9fd51eac5c6ce27",
+   "combat_display_and_hud:<module>.CombatDisplay.cleanup_after_mouse_over": "db1f960657751c8d",
+   "combat_display_and_hud:<module>.InteractionHUD.cleanup_after_mouse_over": "9b42cca8c433db86",
+   "combat_display_and_hud:<module>.PressInteractionHUD.cleanup_after_mouse_over": "a322ea9cc0753934",
+   "combat_display_and_hud:<module>.UnitInfoDisplay.cleanup_after_mouse_over": "b7d23f19db4ee3d6",
+   "gamesprite:<module>.GameSprite.cleanup_after_mouse_over": "a9a787d5497a3dc6",
+   "hexsprite:<module>.HexSprite.cleanup_after_mouse_over": "5189e8bd2eda70db",
+   "pl_bannersprite:<module>.PLBannerSpriteMixIn.cleanup_after_mouse_over": "0681e181e082b91c",
+   "portrait_sprite:<module>.CharacterSheetMixIn.cleanup_after_mouse_over": "b7f17e08af6283f3",
+   "portrait_sprite:<module>.MiniPortraitSprite.cleanup_after_mouse_over": "9d5c98d4eb71f76c",
+   "portrait_sprite:<module>.PortraitRootSprite.cleanup_after_mouse_over": "541ce102b51d4a63",
+   "portrait_sprite:<module>.SmallPortraitSubSpriteMixIn.cleanup_after_mouse_over": "9164941133aef745",
+   "scrollable_pick_lists:<module>.PickListMultiLabelChoice.cleanup_after_mouse_over": "0204c90414e7682c",
+   "story_ink:<module>.ImageHistorySprite.cleanup_after_mouse_over": "ae30e74e49c9cd90",
+   "unitsprite:<module>.UnitSpecialActionButton.cleanup_after_mouse_over": "2492af70ed0ecf63",
+   "unitsprite:<module>.UnitSprite.cleanup_after_mouse_over": "ccd77ecaf7ae48f9",
+   "widgets:<module>.ReactiveMixIn.cleanup_after_mouse_over": "bf33bec913a82c40",
+   "widgets:<module>.ReactiveWidgetWithBackdropMixIn.cleanup_after_mouse_over": "0871a9a77df0b2f0"
+  },
+  "closed_captions_p": {
+   "video_sprite:<module>.VideoSprite.closed_captions_p": "c1f6181dc1c1031f"
+  },
+  "collect_choices_content_and_captions": {
+   "story_ink:<module>.StoryInk.collect_choices_content_and_captions": "a3d3daaa88928390"
+  },
+  "consume_event_queue": {
+   "eventmanager:<module>.EventManager.consume_event_queue": "550ee5eb8199cea2"
+  },
+  "continue_choice_p": {
+   "story_ink:<module>.GameCommand.continue_choice_p": "3d6665f0458134e6"
+  },
+  "creeping_p": {
+   "unit:<module>.Unit.creeping_p": "cf497fb890bf0639",
+   "unitsprite:<module>.UnitSprite.creeping_p": "6121070ed889dce4"
+  },
+  "curr_PlayerI_end_player_round": {
+   "tac_scenario_model:<module>.TacScenarioModel.curr_PlayerI_end_player_round": "30facd1b73966d5a"
+  },
+  "edit_mode_p": {
+   "character_sheet:<module>.CharacterSheetView.edit_mode_p": "a82c6fdd4b9c613f"
+  },
+  "enabled_p": {
+   "widgets:<module>.EnableDisableMixIn.enabled_p": "ee64b99b92c87c4c"
+  },
+  "estimate_overall_to_damage_perc": {
+   "concept_plan:<module>.UnitsPlanC.estimate_overall_to_damage_perc": "4a3334c3ca690922",
+   "concept_plan_combat:<module>.UnitsAttackRootC.estimate_overall_to_damage_perc": "207ad917392cd387"
+  },
+  "find_HexIs_in_LOS": {
+   "map:<module>.Map.find_HexIs_in_LOS": "6b8995f5223b422c"
+  },
+  "find_ScenSplashScrnI": {
+   "gamedisplay:<module>.GameDisplay.find_ScenSplashScrnI": "701b45d530178dd7"
+  },
+  "find_immediate_OrgI_LdrI": {
+   "model:<module>.ScenarioModelRoot.find_immediate_OrgI_LdrI": "6efd09031f79f6ca",
+   "player:<module>.Player.find_immediate_OrgI_LdrI": "6ff829b33a5a0ff8",
+   "unit:<module>.Unit.find_immediate_OrgI_LdrI": "8b1d0ae734f944cb"
+  },
+  "find_special_action_ButtonI_by_state": {
+   "unitsprite:<module>.UnitSpecialActionsRow.find_special_action_ButtonI_by_state": "01eba6a0b7757e89",
+   "unitsprite:<module>.UnitSprite.find_special_action_ButtonI_by_state": "47e266750ea3c56b"
+  },
+  "find_threatening_revealed_enemy_HexIs": {
+   "unit_rpg:<module>.UnitRPGMixIn.find_threatening_revealed_enemy_HexIs": "589ab59f241fd94d"
+  },
+  "format_verbose_txt": {
+   "messagesprite_unit:<module>.MessageMoveOverUnitSprite.format_verbose_txt": "24200db4576c9b49",
+   "messagesprite_unit_attrs:<module>.UnitTiredChangeSprite.format_verbose_txt": "751376286a7fff79"
+  },
+  "fow_uncertain_p": {
+   "portrait_sprite:<module>.PortraitBackdropSprite.fow_uncertain_p": "a9f027b975a2c34b",
+   "unit_fow:<module>.UnitFowMixIn.fow_uncertain_p": "6c898e7e73f3ae06",
+   "unitsprite:<module>.UnitSpecialActionButton.fow_uncertain_p": "d5c0d32f8cb23d03",
+   "unitsprite:<module>.UnitSprite.fow_uncertain_p": "92db3966a2d05183"
+  },
+  "full_cautious_alive_p": {
+   "gt_object:<module>.GT_Object.full_cautious_alive_p": "5486c0e3c8fc7c2b"
+  },
+  "gen_InteractionHUDI": {
+   "unitsprite:<module>.UnitSprite.gen_InteractionHUDI": "32aec13f243774d8"
+  },
+  "gen_UnitsPlanCI": {
+   "mapview:<module>.MapView.gen_UnitsPlanCI": "09babd25dc74e17e",
+   "player:<module>.Player.gen_UnitsPlanCI": "4bc01e41fdac680c"
+  },
+  "gen_and_post_tmp_MsgI_over": {
+   "drawpad:<module>.DrawPad.gen_and_post_tmp_MsgI_over": "deae225763e12738",
+   "gamesprite:<module>.GameSprite.gen_and_post_tmp_MsgI_over": "c5e3c4a5f62dbf77",
+   "hex:<module>.Hex.gen_and_post_tmp_MsgI_over": "55c7350a0bf147ad",
+   "unit:<module>.Unit.gen_and_post_tmp_MsgI_over": "28643dd0459946ce",
+   "unitsprite:<module>.UnitSprite.gen_and_post_tmp_MsgI_over": "87eebd4d11a795cd"
+  },
+  "gen_and_prep_ChoicesColI": {
+   "modal_interface:<module>.DialogBox.gen_and_prep_ChoicesColI": "14ccff2643997e37",
+   "modal_interface:<module>.DialogChoicesViewMixIn.gen_and_prep_ChoicesColI": "53a5f78d5f013d54",
+   "story_ink:<module>.ChoiceCommand.gen_and_prep_ChoicesColI": "c64571257a91c517",
+   "story_ink:<module>.ConsoleCommand.gen_and_prep_ChoicesColI": "8a552fa9aee4fcbd",
+   "story_ink:<module>.StoryChoiceBox.gen_and_prep_ChoicesColI": "dd66106481786bb3"
+  },
+  "gen_bestpath_legal_p_fn": {
+   "concept_ai_offense:<module>.OwnUnitsMoveAdjEnemyC.gen_bestpath_legal_p_fn": "c9c03087879161ef",
+   "concept_plan:<module>.UnitsMultiMoveC.gen_bestpath_legal_p_fn": "8369f4c61f876e9d",
+   "unit:<module>.Unit.gen_bestpath_legal_p_fn": "6a6ec2a956031adb"
+  },
+  "gen_disabled_txt": {
+   "aid_view:<module>.AidEditAttrIconLabelSpriteMixIn.gen_disabled_txt": "8cbdca6e03de18d7",
+   "aid_view:<module>.EditButtonSprite.gen_disabled_txt": "d8bc7bae87848818",
+   "forms:<module>.SingletonCheckBoxForLabeledCheckBoxRow.gen_disabled_txt": "bbbdaa2c4fa819bb",
+   "gamesprite:<module>.GameSprite.gen_disabled_txt": "da37c660ce97c6a5",
+   "main_menu_view:<module>.MainMenuButtonRoot.gen_disabled_txt": "9051ae4830bc80c7",
+   "mapview:<module>.MvWithdrawButton.gen_disabled_txt": "40de7b56c4eb57ab",
+   "men_vs_mission_vcs_buttons:<module>.VCsRootButton.gen_disabled_txt": "4b4444c9962a68e9",
+   "pick_difficulty_level_view:<module>.PickDifficultyLevelButton.gen_disabled_txt": "0c0fe409eebe1b47",
+   "pl_main_inter_scenario_view:<module>.AidYourMenButton.gen_disabled_txt": "360b2756d7ff9c4d",
+   "pl_main_menu_view:<module>.ContinueButton.gen_disabled_txt": "1c54a1c3624f43d9",
+   "pl_main_menu_view:<module>.CreditsButton.gen_disabled_txt": "fc11da0c3845944c",
+   "pl_mini_main_menu_view:<module>.DifficultyLevelButton.gen_disabled_txt": "06f1d4c52a13dc06",
+   "pl_unitsprite:<module>.AimedFireSpecialActionButton.gen_disabled_txt": "575428fe773f5973",
+   "pl_unitsprite:<module>.BolsterActionButton.gen_disabled_txt": "04013811e82ab483",
+   "pl_unitsprite:<module>.ByTheBookSpecialActionButton.gen_disabled_txt": "18fb74407810f106",
+   "pl_unitsprite:<module>.CreepSpecialActionButton.gen_disabled_txt": "afde852b94609171",
+   "pl_unitsprite:<module>.FollowMeSpecialActionButton.gen_disabled_txt": "3ecddc4d505880a7",
+   "pl_unitsprite:<module>.GrandstandSpecialActionButton.gen_disabled_txt": "18fb74407810f106",
+   "pl_unitsprite:<module>.LdrChangeFacingSpecialActionButton.gen_disabled_txt": "51694d22fe00187a",
+   "pl_unitsprite:<module>.PLUnitSpecialActionButton.gen_disabled_txt": "92fad773222849ea",
+   "pl_unitsprite:<module>.PourItOnSpecialActionButton.gen_disabled_txt": "9e94ad1ccb20a058",
+   "pl_unitsprite:<module>.PressActionButton.gen_disabled_txt": "fe37a6a0e6be89a8",
+   "pl_unitsprite:<module>.ReconByFireSpecialActionButton.gen_disabled_txt": "ca6e659caea19efe",
+   "pl_unitsprite:<module>.RestSpecialActionButton.gen_disabled_txt": "3f6b890811231b63",
+   "pl_unitsprite:<module>.ScoutingPartySpecialActionButton.gen_disabled_txt": "d5a48ded17521889",
+   "pl_unitsprite:<module>.SupportActionButton.gen_disabled_txt": "8995e15b739c7742",
+   "pl_unitsprite:<module>.TakeCommandSpecialActionButton.gen_disabled_txt": "9e263cb29d3921a8",
+   "scrollable_pick_lists:<module>.PickListButtonRoot.gen_disabled_txt": "fd5146908ab55649"
+  },
+  "gen_label_txt": {
+   "aid_view:<module>.VictoryLevelAttrTxtLabelSprite.gen_label_txt": "6ba2562bb7f505c3",
+   "bannersprite:<module>.AttrValAndLabelMixIn.gen_label_txt": "4d762986b9b1ad7c",
+   "combat_display_and_hud:<module>.ArmorThicknessCombatDisplaySprite.gen_label_txt": "96709f7962ac5c88",
+   "combat_display_and_hud:<module>.CoverAttrCombatDisplaySprite.gen_label_txt": "325088f10e4672f4",
+   "combat_display_and_hud:<module>.DamageHeaderVsCombatDisplaySprite.gen_label_txt": "1a18568504e4e222",
+   "combat_display_and_hud:<module>.ExactXpInfoAttrValSprite.gen_label_txt": "c408dfa34d4deb39",
+   "combat_display_and_hud:<module>.FullProbCombatDisplayRootSprite.gen_label_txt": "08c78b71354d0d20",
+   "combat_display_and_hud:<module>.MoraleModulateMixIn.gen_label_txt": "808c3eac752923fb",
+   "combat_display_and_hud:<module>.NameInfoAttrValSprite.gen_label_txt": "bd66b4215990c53b",
+   "combat_display_and_hud:<module>.RallyCombatDisplayRootSprite.gen_label_txt": "4abaac57cd791882",
+   "combat_display_and_hud:<module>.RallyHeaderCombatDisplayRootSprite.gen_label_txt": "5a6ccd79539a76aa",
+   "combat_display_and_hud:<module>.RallyLdrIHeaderCombatDisplaySprite.gen_label_txt": "d2e7a59dc1cf8188",
+   "combat_display_and_hud:<module>.WeaponRootAttrCombatDisplaySprite.gen_label_txt": "dc6f9785c6794452",
+   "forms:<module>.HeaderRowForRadioMatrix.gen_label_txt": "7c2cb6c65e2dd1d6",
+   "forms:<module>.LabeledCheckBoxAttrValRow.gen_label_txt": "cd47539aac5bd165",
+   "forms:<module>.LabeledInputRow.gen_label_txt": "4f1328f6cc6e6fd8",
+   "los_tool:<module>.TerrainInfoSprite.gen_label_txt": "bdfb26b363da2755",
+   "men_vs_mission_vcs_buttons:<module>.NonMapObjectiveSprite.gen_label_txt": "9ddad1a7e1eb770d",
+   "vc_modal:<module>.MenVsMissionEarnedTxtSprite.gen_label_txt": "a99df7286d456b48",
+   "vc_modal:<module>.MenVsMissionVCLevelOptionalTxtSprite.gen_label_txt": "2d98b3fc0f53058e",
+   "vc_modal:<module>.MenVsMissionVCLevelTxtSprite.gen_label_txt": "409e8448f6701fe3",
+   "widgets:<module>.LabelValPairMixIn.gen_label_txt": "1fc14617eb5a4764"
+  },
+  "gen_mouse_over_hotkey_method_name": {
+   "unitsprite:<module>.UnitSpecialActionButton.gen_mouse_over_hotkey_method_name": "dd7cea3e5aadc50d",
+   "widgets:<module>.ButtonMixIn.gen_mouse_over_hotkey_method_name": "68197a8a30189918"
+  },
+  "gen_mouse_over_title_txt": {
+   "aid_view:<module>.AidAttrIconLabelSpriteMixIn.gen_mouse_over_title_txt": "ac1597abbff1ca6c",
+   "aid_view:<module>.EditButtonSprite.gen_mouse_over_title_txt": "6056fc3c3724b83b",
+   "character_sheet:<module>.MainPortraitNameTitleSprite.gen_mouse_over_title_txt": "e347ce6d1bc31a97",
+   "character_sheet:<module>.PickMedallionInsigniaMixIn.gen_mouse_over_title_txt": "ca1c3c3ab7d38feb",
+   "gamesprite:<module>.GameSprite.gen_mouse_over_title_txt": "22bee3a9e814de7d",
+   "mapview:<module>.TurnStatusDisplayButton.gen_mouse_over_title_txt": "c27db778734dd4bb",
+   "portrait_sprite:<module>.SmallPortraitMoraleBar.gen_mouse_over_title_txt": "28f30463a7e4c9ef",
+   "unit_mindsets_gui:<module>.UnitMindSetIconRootSprite.gen_mouse_over_title_txt": "39a08978df29f248",
+   "unitsprite:<module>.UnitSpecialActionButton.gen_mouse_over_title_txt": "6aa3e440c488cd18"
+  },
+  "gen_mouse_over_txt": {
+   "aid_view:<module>.AidCostRootSprite.gen_mouse_over_txt": "4e2eb9c6cc65df12",
+   "aid_view:<module>.AidIconAttrValSprite.gen_mouse_over_txt": "5273a7a99090297c",
+   "aid_view:<module>.EditButtonSprite.gen_mouse_over_txt": "e07ee38e10785c94",
+   "character_sheet:<module>.CharacterSheetMediumPortraitBackdropSprite.gen_mouse_over_txt": "fc11da0c3845944c",
+   "character_sheet:<module>.MainPortraitNameTitleSprite.gen_mouse_over_txt": "778549e1d298c8db",
+   "character_sheet:<module>.PickMedallionInsigniaMixIn.gen_mouse_over_txt": "5773b1d179441862",
+   "combat_display_and_hud:<module>.ComDispDonutSprite.gen_mouse_over_txt": "d79c450f21f67557",
+   "combat_display_and_hud:<module>.DamageHeaderCombatDisplaySprite.gen_mouse_over_txt": "fd364a66679310f3",
+   "combat_display_and_hud:<module>.FullProbCombatDisplayRootSprite.gen_mouse_over_txt": "ef6ad7eacf48a38f",
+   "combat_display_and_hud:<module>.InitiativeDonutSprite.gen_mouse_over_txt": "44a7004ff1deb847",
+   "combat_display_and_hud:<module>.MaxWeaponRangeRootSprite.gen_mouse_over_txt": "8115fb5e3fbfbc75",
+   "combat_display_and_hud:<module>.UnitStatsCardBackdropSprite.gen_mouse_over_txt": "31e7e3df26a6a3e3",
+   "forms:<module>.LabelSpriteForInputRow.gen_mouse_over_txt": "79f7cdfd2dcba825",
+   "gamesprite:<module>.GameSprite.gen_mouse_over_txt": "7c7b972948a9ba37",
+   "main_menu_view:<module>.MainMenuLoadCamPickListChoice.gen_mouse_over_txt": "f145eb1f1d328fe5",
+   "main_menu_view:<module>.MainMenuLoadScenPickListChoice.gen_mouse_over_txt": "c26c3b4150e25e81",
+   "mapview:<module>.TurnStatusDisplayButton.gen_mouse_over_txt": "42c66c69e0396b25",
+   "objective_sprite:<module>.MapObjectiveSprite.gen_mouse_over_txt": "ecd0db51a33270d9",
+   "pl_main_inter_scenario_view:<module>.AidYourMenButton.gen_mouse_over_txt": "67fbcf10f83317fc",
+   "pl_unitsprite:<module>.BolsterActionButton.gen_mouse_over_txt": "0e37c29e4c2056cb",
+   "pl_unitsprite:<module>.PLUnitSpecialActionButton.gen_mouse_over_txt": "b895c3b7d3be3de9",
+   "portrait_sprite:<module>.ImmediateOrgDisplayTitleSprite.gen_mouse_over_txt": "9f6e17c2702ea6c8",
+   "portrait_sprite:<module>.LeadershipDisplayTitleSprite.gen_mouse_over_txt": "6ffab3c4d1bd5029",
+   "portrait_sprite:<module>.MalStatusDisplayTitleSprite.gen_mouse_over_txt": "3a5e048f04f7f490",
+   "portrait_sprite:<module>.PointLdrStatusSprite.gen_mouse_over_txt": "cff4ae96b84e8977",
+   "portrait_sprite:<module>.PortraitBackdropSprite.gen_mouse_over_txt": "4ef1b7cde372ce2f",
+   "portrait_sprite:<module>.SmallPortraitMoraleBar.gen_mouse_over_txt": "fc6f8f9e9efe12d6",
+   "scrollable_pick_lists:<module>.PickListMultiLabelChoice.gen_mouse_over_txt": "88587f55010982ff",
+   "sliders:<module>.SliderHandle.gen_mouse_over_txt": "67ca767aa682c35d",
+   "story_ink:<module>.HistorySprite.gen_mouse_over_txt": "dc1109967e8c1360",
+   "story_ink:<module>.ImageHistorySprite.gen_mouse_over_txt": "f853edd25a61769f",
+   "unit_mindsets_gui:<module>.UnitMindSetIconRootSprite.gen_mouse_over_txt": "e0fc82ea2210f864",
+   "unit_mindsets_model:<module>.UnitMindSetRoot.gen_mouse_over_txt": "1bb147be9669e8d1",
+   "widgets:<module>.ButtonMixIn.gen_mouse_over_txt": "280d181302bb296c"
+  },
+  "gen_new_save_game_folder": {
+   "pl_save_game:<module>.gen_new_save_game_folder": "9b86084dcdf1acc3"
+  },
+  "gen_sprite_calls": {
+   "scen_splash_scrn:<module>.ScenSplashScrn.gen_sprite_calls": "e98af2a128654db6",
+   "special_effects:<module>.SpriteChainScrnRoot.gen_sprite_calls": "c383827175efd49a"
+  },
+  "gen_txt": {
+   "ai_tools:<module>.AIUtilMessageSprite.gen_txt": "ec49250fbcf54f49",
+   "aid_view:<module>.AidAttrTxtLabelSprite.gen_txt": "623cc44d2188a68c",
+   "aid_view:<module>.AidAttrValSprite.gen_txt": "0d8ab9fbf9f249c3",
+   "aid_view:<module>.AidCostRootSprite.gen_txt": "3fa0a7f2e4707b78",
+   "aid_view:<module>.FullOrgAidTitleSprite.gen_txt": "dd4bacf3d890be2e",
+   "aid_view:<module>.PlaceholderLargePortraitSprite.gen_txt": "a28634728bb93da9",
+   "aid_view:<module>.TrustEarnedAidAttrValSprite.gen_txt": "6e4ea91ccee83d87",
+   "aid_view:<module>.UnitContainerAidTitleSprite.gen_txt": "e4834da0e518f22a",
+   "bannersprite:<module>.Attr1Sprite.gen_txt": "8c881d473f40ccab",
+   "bannersprite:<module>.Attr2Sprite.gen_txt": "01502b8e20ed86be",
+   "bannersprite:<module>.Attr3Sprite.gen_txt": "7f7cff1b91f59d5d",
+   "bannersprite:<module>.Attr5Sprite.gen_txt": "867676392d3bf7f2",
+   "bannersprite:<module>.BannerSprite.gen_txt": "1bb147be9669e8d1",
+   "bannersprite:<module>.EstimatedDamageTxtSprite.gen_txt": "473d908cacbd45c6",
+   "bannersprite:<module>.NameAttrValSprite.gen_txt": "692b7453e9db9315",
+   "bannersprite:<module>.ProbabilitySubSprite.gen_txt": "fec20e1a106689c0",
+   "bannersprite:<module>.RallyExpectedSpriteMixIn.gen_txt": "5d69690e5f27bd31",
+   "character_sheet:<module>.InsigniaPickMatrixTitleSprite.gen_txt": "61b863eb6ad861c3",
+   "character_sheet:<module>.MainPortraitNameInputField.gen_txt": "95f879c48eef94ea",
+   "character_sheet:<module>.MainPortraitNameTitleSprite.gen_txt": "03a2124c9afca564",
+   "character_sheet:<module>.PortraitPickTitleSprite.gen_txt": "ba3a8f60b2425892",
+   "character_sheet:<module>.UnitMindSetsWheelTitleSprite.gen_txt": "2fbfec9e22da442b",
+   "combat_display_and_hud:<module>.BootcampAttackHelpMessage.gen_txt": "f11a875a8107ec64",
+   "forms:<module>.LabelSpriteForInputRow.gen_txt": "2899a8f41f7900b8",
+   "forms:<module>.TextInputFieldForInputRow.gen_txt": "a563165f133407d4",
+   "gameconsoleview:<module>.ActivationsStatus.gen_txt": "772cffad99e3a1a5",
+   "gameconsoleview:<module>.GameTurnStatus.gen_txt": "13405c384e78b2c6",
+   "gameconsoleview:<module>.ImpulseStatus.gen_txt": "f403f6ea2d34bbfb",
+   "gameconsoleview:<module>.PlayerVPsStatus.gen_txt": "3c809f597a48cec8",
+   "gameconsoleview:<module>.RecorderStatus.gen_txt": "30db1c04803ea148",
+   "gamedisplay:<module>.FPSSprite.gen_txt": "18c2d6627fbfb4d2",
+   "inter_scenario_view:<module>.TmpClickToContinueSprite.gen_txt": "496332b2b009f94a",
+   "los_tool:<module>.LOSControlsLegendSprite.gen_txt": "a35960f9a5e77442",
+   "los_tool:<module>.LOSXPLegendSprite.gen_txt": "17d1ee9e3a8ab248",
+   "mapview:<module>.GameTurnLabelPairSprite.gen_txt": "e7957f207dcf16be",
+   "men_vs_mission_vcs_buttons:<module>.HideMissionVCsButton.gen_txt": "ff7460a519a8df9f",
+   "men_vs_mission_vcs_buttons:<module>.MapLegendSprite.gen_txt": "19ca25ba48027c35",
+   "men_vs_mission_vcs_buttons:<module>.NonMapObjectiveLabelSprite.gen_txt": "4296c596ca2ca0a2",
+   "men_vs_mission_vcs_buttons:<module>.NonMapObjectiveSprite.gen_txt": "1bb147be9669e8d1",
+   "men_vs_mission_vcs_buttons:<module>.NonMapObjectiveValSprite.gen_txt": "2bd3da47b7dcf53b",
+   "men_vs_mission_vcs_buttons:<module>.NonMapVPsHeaderSprite.gen_txt": "2fbfec9e22da442b",
+   "men_vs_mission_vcs_buttons:<module>.VCLevelHeaderRootSprite.gen_txt": "f1f9fb49ea036624",
+   "men_vs_mission_vcs_buttons:<module>.VCSprite.gen_txt": "34101d7ee3d2565f",
+   "men_vs_mission_vcs_buttons:<module>.VCsRootButton.gen_txt": "3b7dabe548f6772a",
+   "messagesprite:<module>.MessageSprite.gen_txt": "fa0c4f4fbc973572",
+   "messagesprite:<module>.MouseOverMessageSprite.gen_txt": "ae30be3c16cac4db",
+   "messagesprite:<module>.TitleBarSprite.gen_txt": "61ab46fc8a8456aa",
+   "messagesprite_unit_attrs:<module>.FOWStatusRootMessageSprite.gen_txt": "a64feb61ed90a653",
+   "messagesprite_unit_attrs:<module>.NuMoraleStateSprite.gen_txt": "eb641e11a323077e",
+   "messagesprite_unit_attrs:<module>.UndauntedSprite.gen_txt": "a7487b1a4f9af7c0",
+   "messagesprite_unit_attrs:<module>.UnitAttrChangeSparkleSpriteMixin.gen_txt": "dc460b385d1565c7",
+   "messagesprite_unit_attrs:<module>.UnitAttrChangeSprite.gen_txt": "8ee73a539a68d2d3",
+   "messagesprite_unit_attrs:<module>.UnitTiredChangeSprite.gen_txt": "7d9e1c60808c17a8",
+   "modal_interface:<module>.ClickToContinueSprite.gen_txt": "3a61bf033882cea0",
+   "modal_interface:<module>.NoButton.gen_txt": "c7e66bc4017c1b17",
+   "modal_interface:<module>.YesButton.gen_txt": "cbcdca06e982f257",
+   "pick_difficulty_level_view:<module>.PickDifficultyLevelHelpMessage.gen_txt": "43336bd38ec80ad1",
+   "pl_main_inter_scenario_view:<module>.MainInterTitleBarSprite.gen_txt": "5d86e55915a11694",
+   "pl_main_inter_scenario_view:<module>.ScrollZoomOrClickSprite.gen_txt": "2fbfec9e22da442b",
+   "pl_main_inter_scenario_view:<module>.YourWorldTitleBar.gen_txt": "2fbfec9e22da442b",
+   "pl_main_menu_view:<module>.ImageSeenSprite.gen_txt": "82d26be7f3a1169a",
+   "pl_main_menu_view:<module>.ImageSeenTitleSprite.gen_txt": "447756e473016147",
+   "pl_main_menu_view:<module>.ImagesSeenTitleSprite.gen_txt": "01f5cea937dc34b3",
+   "pl_main_menu_view:<module>.MainMenuVersionMsgSprite.gen_txt": "7cc62e1c35102b7e",
+   "pl_unitsprite:<module>.ByTheBookSpecialActionButton.gen_txt": "1bb147be9669e8d1",
+   "pl_unitsprite:<module>.FollowMeSpecialActionButton.gen_txt": "1bb147be9669e8d1",
+   "pl_unitsprite:<module>.GrandstandSpecialActionButton.gen_txt": "1bb147be9669e8d1",
+   "pl_unitsprite:<module>.InfiltrateSpecialActionButton.gen_txt": "1bb147be9669e8d1",
+   "portrait_sprite:<module>.ImmediateOrgDisplayTitleSprite.gen_txt": "13aeff786eab7ee4",
+   "portrait_sprite:<module>.PortraitSpriteMixIn.gen_txt": "6c6c7407b95084c7",
+   "portrait_sprite:<module>.PortraitStatusMsgRootSprite.gen_txt": "5c72311190964110",
+   "scrollable_pick_lists:<module>.HeaderPickListLabel.gen_txt": "0848cc234487e18b",
+   "scrollable_pick_lists:<module>.LastPickMsg.gen_txt": "c7a0c20f18e332da",
+   "story_ink:<module>.StoryChoiceButton.gen_txt": "09282a958d6f87c4",
+   "txtsubhexsprite:<module>.MapXYSprite.gen_txt": "f8641cea86d1e875",
+   "unit_mindsets_gui:<module>.DiamondLevelNSprite.gen_txt": "6024a61587122b2b",
+   "unit_mindsets_gui:<module>.MindSetStatusMessageOverSprite.gen_txt": "5b7c0656e276c311",
+   "unitsprite:<module>.UnitSpecialActionButton.gen_txt": "25b7970cf11f8cdc",
+   "widgets:<module>.LabelValPairMixIn.gen_txt": "a563165f133407d4",
+   "widgets:<module>.TextInputField.gen_txt": "8a295bee1ccbb38f"
+  },
+  "gen_unit_mindset_mouse_over_status_str": {
+   "unit_rpg:<module>.UnitRPGMixIn.gen_unit_mindset_mouse_over_status_str": "891cfc3fdb84c61e"
+  },
+  "gen_val_txt": {
+   "aid_view:<module>.TrustEarnedAidEditWidget.gen_val_txt": "2067f4e67cb2eda6",
+   "bannersprite:<module>.AttrValAndLabelMixIn.gen_val_txt": "cdeec7770d7793e2",
+   "combat_display_and_hud:<module>.AttrCombatDisplaySprite.gen_val_txt": "7f41749d7fb3a620",
+   "combat_display_and_hud:<module>.CombatFatigueAttrValSprite.gen_val_txt": "4d9c04264ce8e07e",
+   "combat_display_and_hud:<module>.CommandRangeInfoAttrValSprite.gen_val_txt": "a510670395c21555",
+   "combat_display_and_hud:<module>.CoverAttrCombatDisplaySprite.gen_val_txt": "ccad58477aa3addf",
+   "combat_display_and_hud:<module>.DamageHeaderCombatDisplaySprite.gen_val_txt": "eb5bfbdc5ee564f3",
+   "combat_display_and_hud:<module>.DamageHeaderVsCombatDisplaySprite.gen_val_txt": "1bb147be9669e8d1",
+   "combat_display_and_hud:<module>.EarnedTrustInfoAttrValSprite.gen_val_txt": "9970466ea40bb646",
+   "combat_display_and_hud:<module>.EspritAsModInfoAttrValSprite.gen_val_txt": "fce8662ed5048736",
+   "combat_display_and_hud:<module>.FullProbCombatDisplayRootSprite.gen_val_txt": "1bb147be9669e8d1",
+   "combat_display_and_hud:<module>.HardWeaponAttrMixIn.gen_val_txt": "1ac123af945c5689",
+   "combat_display_and_hud:<module>.IneligibleCombatDisplaySprite.gen_val_txt": "704e593816456775",
+   "combat_display_and_hud:<module>.LtMalMoraleModsInfoAttrValSprite.gen_val_txt": "084d8f5b1ec23616",
+   "combat_display_and_hud:<module>.MaxWeaponRangeRootSprite.gen_val_txt": "06d7810960b111d7",
+   "combat_display_and_hud:<module>.MinWeaponRangeSprite.gen_val_txt": "8202aa86403cb639",
+   "combat_display_and_hud:<module>.MoraleHeaderInfoAttrValSprite.gen_val_txt": "c4758b5c017fac24",
+   "combat_display_and_hud:<module>.NameInfoAttrValSprite.gen_val_txt": "1bb147be9669e8d1",
+   "combat_display_and_hud:<module>.OrgsInfoAttrValSprite.gen_val_txt": "b8c22b00158a3be0",
+   "combat_display_and_hud:<module>.PenetrationCombatDisplaySpriteRoot.gen_val_txt": "2e7873b58e3590b3",
+   "combat_display_and_hud:<module>.RallyAttrCombatDisplayRootSprite.gen_val_txt": "3f8e2155b663ecbf",
+   "combat_display_and_hud:<module>.RallyCUIBaseAttrCombatDisplaySprite.gen_val_txt": "615fa8245b1ff637",
+   "combat_display_and_hud:<module>.RallyHeaderCombatDisplayRootSprite.gen_val_txt": "fdf10b6d66fd9806",
+   "combat_display_and_hud:<module>.RallyLdrBaseAttrCombatDisplaySprite.gen_val_txt": "237848ab44962415",
+   "combat_display_and_hud:<module>.SoftWeaponAttrMixIn.gen_val_txt": "845ea710f158adbd",
+   "combat_display_and_hud:<module>.StrInfAttrValSprite.gen_val_txt": "1c17f815cb0bd6a7",
+   "combat_display_and_hud:<module>.SuppressInfoAttrValSprite.gen_val_txt": "ddc3be964740369f",
+   "combat_display_and_hud:<module>.TiredAttrValSprite.gen_val_txt": "116de34ff18fd9c7",
+   "combat_display_and_hud:<module>.TrustAsModInfoAttrValSprite.gen_val_txt": "137b855254bd35a7",
+   "combat_display_and_hud:<module>.TrustByRankInfoAttrValSprite.gen_val_txt": "5fcf8df24081052f",
+   "combat_display_and_hud:<module>.WeaponRootAttrCombatDisplaySprite.gen_val_txt": "2e7873b58e3590b3",
+   "combat_display_and_hud:<module>.XpAsModInfoAttrValSprite.gen_val_txt": "2ca68e5bbf815d2b",
+   "forms:<module>.AttrValRowRoot.gen_val_txt": "c00f2ae21cb1c24d",
+   "forms:<module>.LabeledInputRow.gen_val_txt": "fc5239af817739f5",
+   "forms:<module>.TextInputFieldForInputRow.gen_val_txt": "8f3a62d7be2a21af",
+   "men_vs_mission_vcs_buttons:<module>.NonMapObjectiveSprite.gen_val_txt": "8491103fb6b7e7af",
+   "widgets:<module>.LabelValPairMixIn.gen_val_txt": "2fbfec9e22da442b"
+  },
+  "get_AidAttrValSpriteI": {
+   "aid_view:<module>.AidAttrLabelAndValPairRootSprite.get_AidAttrValSpriteI": "f5046cfc0a71478c",
+   "aid_view:<module>.AidEditRootWidget.get_AidAttrValSpriteI": "eadaa4e8c8f56026",
+   "aid_view:<module>.AidEditWidgetPartMixIn.get_AidAttrValSpriteI": "771918d6cd68bf57"
+  },
+  "get_AidEditWidgetI": {
+   "aid_view:<module>.AidEditWidgetPartMixIn.get_AidEditWidgetI": "860383af20206902",
+   "aid_view:<module>.EditButtonSprite.get_AidEditWidgetI": "da73598534c2055f",
+   "aid_view:<module>.PlusUndoEditRow.get_AidEditWidgetI": "860383af20206902"
+  },
+  "get_AidUnitContainerSpriteI": {
+   "aid_view:<module>.AidButton.get_AidUnitContainerSpriteI": "19cde59c2e2b9e48",
+   "aid_view:<module>.AidEditRow.get_AidUnitContainerSpriteI": "860383af20206902",
+   "aid_view:<module>.AidView.get_AidUnitContainerSpriteI": "69c48ae90d65c235",
+   "aid_view:<module>.EditButtonSprite.get_AidUnitContainerSpriteI": "1c60c66e15673fdd",
+   "portrait_sprite:<module>.MalStatusPortraitBackdropSelectionSprite.get_AidUnitContainerSpriteI": "e59dc96db466ab4b",
+   "portrait_sprite:<module>.MalStatusPortraitRootSprite.get_AidUnitContainerSpriteI": "f025dc226c8a29ee"
+  },
+  "get_ArrowSpriteI": {
+   "gamesprite:<module>.GameSprite.get_ArrowSpriteI": "4c701f7a94b39ba3"
+  },
+  "get_GEI_early": {
+   "util__gt_debug_utils:<module>.get_GEI_early": "a8c49e3b6a266c34"
+  },
+  "get_HSI": {
+   "bannersprite:<module>.RPGBackdropSprite.get_HSI": "95aba80db848cfa7",
+   "bannersprite:<module>.USIWidgetMixIn.get_HSI": "2edc78123a617b36",
+   "combat_display_and_hud:<module>.BannerSpriteCombatDisplay.get_HSI": "2edc78123a617b36",
+   "combat_display_and_hud:<module>.CombatDisplaySpriteMixIn.get_HSI": "2edc78123a617b36",
+   "gamesprite:<module>.AboveMapSprite.get_HSI": "e00572c398855044",
+   "gamesprite:<module>.GameSprite.get_HSI": "1bb147be9669e8d1",
+   "hex:<module>.Hex.get_HSI": "49f05eb4bd1a3f74",
+   "hexsprite:<module>.HexCoverSprite.get_HSI": "1379934aed7f8e76",
+   "los_tool:<module>.TerrainInfoCol.get_HSI": "3b88f119509569e2",
+   "los_tool:<module>.TerrainInfoSprite.get_HSI": "6bb15ea9d5aab5b0",
+   "mapview:<module>.MapView.get_HSI": "af8e53a92b4b17e4",
+   "men_vs_mission_vcs_buttons:<module>.VCsRootButton.get_HSI": "1bb147be9669e8d1",
+   "model_object:<module>.AboveMapObject.get_HSI": "bb1bf74821973c44",
+   "model_object:<module>.SubHexObject.get_HSI": "bb1bf74821973c44",
+   "pl_bannersprite:<module>.PLBannerSpriteMixIn.get_HSI": "2edc78123a617b36",
+   "pl_hexsprite:<module>.SupportTargetedSprite.get_HSI": "1379934aed7f8e76",
+   "pl_mapview:<module>.PLMapView.get_HSI": "270b098632d08c52",
+   "portrait_sprite:<module>.PointLdrStatusSprite.get_HSI": "1bb147be9669e8d1",
+   "portrait_sprite:<module>.PortraitSpriteMixIn.get_HSI": "6ec79513abbf7b15",
+   "portrait_sprite:<module>.PortraitTitleSprite.get_HSI": "1bb147be9669e8d1",
+   "portrait_sprite:<module>.SmallPortraitOrdersWidgetRow.get_HSI": "97d3869d94cc1ef2",
+   "portrait_sprite:<module>.SmallPortraitSubSpriteMixIn.get_HSI": "97d3869d94cc1ef2",
+   "portrait_sprite:<module>.SmallPortraitXpWidgetColBackdropSprite.get_HSI": "1bb147be9669e8d1",
+   "roadsprite:<module>.RoadSprite.get_HSI": "860383af20206902",
+   "subhexsprite:<module>.SubHexSprite.get_HSI": "54214646ae237ed0",
+   "unitbasesprite:<module>.UnitBasesSprite.get_HSI": "97d3869d94cc1ef2",
+   "widgets:<module>.HexArrowTitleFontSprite.get_HSI": "6bb15ea9d5aab5b0",
+   "widgets:<module>.HexArrowTitleSprite.get_HSI": "6bb15ea9d5aab5b0"
+  },
+  "get_HUDI": {
+   "bannersprite:<module>.BannerSprite.get_HUDI": "50e8c2d71f79e5dd",
+   "bannersprite:<module>.CombatConditionsCol.get_HUDI": "56c7d2422456d4c2",
+   "bannersprite:<module>.EstimatedRootSpriteMixIn.get_HUDI": "a24eb2afb12ee0c5",
+   "bannersprite:<module>.NovelAttacksRow.get_HUDI": "5bf4dc2710ab7ad6",
+   "bannersprite:<module>.USIWidgetMixIn.get_HUDI": "4d9fa2d37c0d4b72",
+   "combat_display_and_hud:<module>.AttrValColCombatDisplay.get_HUDI": "5bf4dc2710ab7ad6",
+   "combat_display_and_hud:<module>.BannerSpriteCombatDisplay.get_HUDI": "9bf7ea21eae1e364",
+   "combat_display_and_hud:<module>.BannerSpriteUnitInfo.get_HUDI": "1bb147be9669e8d1",
+   "combat_display_and_hud:<module>.CombatDisplay.get_HUDI": "da4d4cd7b41e21b2",
+   "combat_display_and_hud:<module>.CombatDisplaySpriteMixIn.get_HUDI": "5bf4dc2710ab7ad6",
+   "combat_display_and_hud:<module>.UnitCombatDisplay.get_HUDI": "cdbd0f84ff4095e5",
+   "combat_display_and_hud:<module>.UnitStatsCard.get_HUDI": "94c133082b0d4307",
+   "mapview:<module>.MapView.get_HUDI": "da4d4cd7b41e21b2",
+   "messagesprite_unit_attrs:<module>.NuMoraleStateSprite.get_HUDI": "d425537f4eb394e2",
+   "unitsprite:<module>.UnitSpecialActionButton.get_HUDI": "4d9fa2d37c0d4b72",
+   "unitsprite:<module>.UnitSprite.get_HUDI": "4dcaade2d046af05"
+  },
+  "get_InputWidgetI": {
+   "forms:<module>.HeaderRow.get_InputWidgetI": "1bb147be9669e8d1",
+   "forms:<module>.LabeledInputRow.get_InputWidgetI": "26410f944650d89d"
+  },
+  "get_InsigniaPickMatrixI": {
+   "character_sheet:<module>.CharacterSheetModal.get_InsigniaPickMatrixI": "2ba16c61156c3aae",
+   "character_sheet:<module>.CharacterSheetView.get_InsigniaPickMatrixI": "dcd1efe1d7be112f"
+  },
+  "get_LabelSpriteI": {
+   "forms:<module>.LabeledInputRow.get_LabelSpriteI": "caf7ca9fde1d50d1"
+  },
+  "get_LeadershipDisplayI": {
+   "mapview:<module>.MapView.get_LeadershipDisplayI": "561a75460e0e1a49",
+   "unit:<module>.Unit.get_LeadershipDisplayI": "149ae57c5c24264b",
+   "unitsprite:<module>.UnitSprite.get_LeadershipDisplayI": "ffde533a8a22a9eb"
+  },
+  "get_MCI": {
+   "event:<module>.Event.get_MCI": "23fa8a6b449a0f35",
+   "gamedisplay:<module>.GameDisplay.get_MCI": "23fa8a6b449a0f35",
+   "gameengine:<module>.GameEngine.get_MCI": "b5fe8d2320512935",
+   "gamesprite:<module>.GameSprite.get_MCI": "23fa8a6b449a0f35",
+   "gui:<module>.TacScenarioGUI.get_MCI": "23fa8a6b449a0f35",
+   "modal_interface:<module>.ModalInterface.get_MCI": "5dd2325952e75ede",
+   "view:<module>.View.get_MCI": "23fa8a6b449a0f35"
+  },
+  "get_MapObjectiveI": {
+   "hex:<module>.Hex.get_MapObjectiveI": "be64b85b09f537f9",
+   "hexsprite:<module>.HexSprite.get_MapObjectiveI": "527637677342652c",
+   "objective_sprite:<module>.MapObjectiveSprite.get_MapObjectiveI": "bd6f25409a0794fa",
+   "unit_combat:<module>.UnitCombatMixIn.get_MapObjectiveI": "cbf4b2d708574d0b"
+  },
+  "get_MapObjectiveIs": {
+   "tac_scenario_model:<module>.TacScenarioModel.get_MapObjectiveIs": "a72733e0c48e72bb",
+   "vcs:<module>.VC.get_MapObjectiveIs": "11d5540f90746a2a"
+  },
+  "get_MapViewI": {
+   "concept:<module>.Concept.get_MapViewI": "667ebf6d764a93e1",
+   "gameengine:<module>.GameEngine.get_MapViewI": "b9f7cdca307438fe",
+   "gt_object:<module>.GT_Object.get_MapViewI": "aac73155c20060ea",
+   "gui:<module>.GUI.get_MapViewI": "1bb147be9669e8d1",
+   "gui:<module>.TacScenarioGUI.get_MapViewI": "f82a6466612f7d50",
+   "hexsprite:<module>.HexSprite.get_MapViewI": "3e064291b3b88b43"
+  },
+  "get_NavButtonIs": {
+   "topics_view:<module>.TopicContainerSprite.get_NavButtonIs": "cb5c96f26abfab02",
+   "topics_view:<module>.TopicsView.get_NavButtonIs": "708ddaf5c452a691"
+  },
+  "get_OnScrnI_draw_rect": {
+   "gamedisplay:<module>.GameDisplay.get_OnScrnI_draw_rect": "d74ff0c77a86f757",
+   "view:<module>.View.get_OnScrnI_draw_rect": "a8ea3519b69c681f"
+  },
+  "get_OwnerI": {
+   "objective:<module>.MapObjective.get_OwnerI": "86ba088946dab146",
+   "objective_sprite:<module>.MapObjectiveSprite.get_OwnerI": "5bbbe6e45a6afbe1"
+  },
+  "get_PickSpriteIs": {
+   "character_sheet:<module>.PickMixIn.get_PickSpriteIs": "576e3f7385b80b59",
+   "character_sheet:<module>.PortraitPickRow.get_PickSpriteIs": "34681a6f64ff3a2d"
+  },
+  "get_PlanCI": {
+   "bannersprite:<module>.BannerSprite.get_PlanCI": "c201e33824016c16",
+   "bannersprite:<module>.BolsterExpectedPezMatrix.get_PlanCI": "35e16ae8253bcbc2",
+   "bannersprite:<module>.EstimatedRootSpriteMixIn.get_PlanCI": "0eb6b4deea579cdf",
+   "bannersprite:<module>.NovelAttacksRow.get_PlanCI": "1126c6467f8fe3cb",
+   "bannersprite:<module>.ProbabilitySubSprite.get_PlanCI": "b569d93181407b03",
+   "combat:<module>.AttackObject.get_PlanCI": "ad4923a69d6eb6ad",
+   "combat_display_and_hud:<module>.BannerSpriteCombatDisplay.get_PlanCI": "35e16ae8253bcbc2",
+   "combat_display_and_hud:<module>.CombatDisplaySpriteMixIn.get_PlanCI": "f1baea6c00b55e89",
+   "combat_display_and_hud:<module>.InteractionHUD.get_PlanCI": "ad4923a69d6eb6ad",
+   "combat_display_and_hud:<module>.TargetCursorSprite.get_PlanCI": "43910303fee459cd",
+   "event:<module>.Event.get_PlanCI": "ad4923a69d6eb6ad",
+   "explosion:<module>.Explosion.get_PlanCI": "b429d73a91aac3b4",
+   "explosionsprite:<module>.ExplosionSpriteMixIn.get_PlanCI": "b17fc35425c89103",
+   "explosionsprite:<module>.ShotSprite.get_PlanCI": "3c17d5670fbf5111",
+   "plan_event:<module>.CommitOrFailEvent.get_PlanCI": "947849ccbd396ede",
+   "plan_event:<module>.UnitsPlanReqEvent.get_PlanCI": "ad4923a69d6eb6ad",
+   "unitsprite:<module>.UnitSpecialActionButton.get_PlanCI": "ad4923a69d6eb6ad",
+   "weapon:<module>.Weapon.get_PlanCI": "28ddec7c141f26b6"
+  },
+  "get_PointLdrSmallPortraitSpriteI": {
+   "pl_unitsprite:<module>.LdrSpriteMixIn.get_PointLdrSmallPortraitSpriteI": "31b98151e8bf6c03",
+   "portrait_sprite:<module>.LeadershipDisplay.get_PointLdrSmallPortraitSpriteI": "8bc6197624dc6e4a",
+   "portrait_sprite:<module>.PointLdrStatusBackdropSprite.get_PointLdrSmallPortraitSpriteI": "09ab11280c69882f",
+   "portrait_sprite:<module>.PointLdrStatusSprite.get_PointLdrSmallPortraitSpriteI": "1379934aed7f8e76"
+  },
+  "get_PortraitPickRowI": {
+   "character_sheet:<module>.CharacterSheetModal.get_PortraitPickRowI": "036a7af3d37ebb55",
+   "character_sheet:<module>.CharacterSheetView.get_PortraitPickRowI": "a72f3ddf73378af3"
+  },
+  "get_PortraitStatusMsgI": {
+   "portrait_sprite:<module>.MiniPortraitSprite.get_PortraitStatusMsgI": "1bb147be9669e8d1",
+   "portrait_sprite:<module>.PortraitBackdropSprite.get_PortraitStatusMsgI": "0ffa33765029ec9d",
+   "portrait_sprite:<module>.PortraitRootSprite.get_PortraitStatusMsgI": "4c5d37e8c9b304d5",
+   "portrait_sprite:<module>.SingletonPortraitCol.get_PortraitStatusMsgI": "ceef83b247a4479f"
+  },
+  "get_RefI": {
+   "gamedisplay:<module>.GameDisplay.get_RefI": "c315fdf7d9f3267c",
+   "gamesprite:<module>.GameSprite.get_RefI": "8144b9695910bf4d",
+   "view:<module>.View.get_RefI": "c73bf214c81574f0"
+  },
+  "get_RefI_draw_rect": {
+   "gamedisplay:<module>.GameDisplay.get_RefI_draw_rect": "d18d41f096cec94e",
+   "gamesprite:<module>.GameSprite.get_RefI_draw_rect": "c46b7f26c48a6d11",
+   "view:<module>.View.get_RefI_draw_rect": "a8ea3519b69c681f"
+  },
+  "get_SliderHandleI": {
+   "sliders:<module>.SliderHandleBackdropSprite.get_SliderHandleI": "1379934aed7f8e76",
+   "sliders:<module>.SliderOnlyWidgetRoot.get_SliderHandleI": "6904c482128b832a",
+   "sliders:<module>.SliderRoot.get_SliderHandleI": "2cb140e6fe3a4a19",
+   "sliders:<module>.SliderWidgetSubSpriteMixIn.get_SliderHandleI": "2cb140e6fe3a4a19"
+  },
+  "get_SmallPortraitSpriteI": {
+   "portrait_sprite:<module>.MalStatusSmallPortraitAttrIconOrderMixIn.get_SmallPortraitSpriteI": "d4fd3c83bddd91fc",
+   "portrait_sprite:<module>.PortraitBackdropSprite.get_SmallPortraitSpriteI": "b2e515275c742e72",
+   "portrait_sprite:<module>.SmallPortraitAttrIconMixIn.get_SmallPortraitSpriteI": "94646bf171a5bc10",
+   "portrait_sprite:<module>.SmallPortraitAttrIconOrderMixIn.get_SmallPortraitSpriteI": "a3396b3ce7ab9d1f",
+   "portrait_sprite:<module>.SmallPortraitMedallionInsigniaBorderSprite.get_SmallPortraitSpriteI": "68f6697201b565b9",
+   "portrait_sprite:<module>.SmallPortraitSubSpriteMixIn.get_SmallPortraitSpriteI": "a3396b3ce7ab9d1f",
+   "portrait_sprite:<module>.SmallPortraitWidgetVectorBackdropSprite.get_SmallPortraitSpriteI": "74259292919cd85e",
+   "unit_mindsets_gui:<module>.UnitMindSetIconRootSprite.get_SmallPortraitSpriteI": "1379934aed7f8e76",
+   "unitsprite:<module>.UnitSprite.get_SmallPortraitSpriteI": "7d8ed113e3dd3eb6"
+  },
+  "get_TerrainOverlayIs": {
+   "hex:<module>.Hex.get_TerrainOverlayIs": "3acfad1d5705d40b"
+  },
+  "get_TopicContainerSpriteI": {
+   "topics_view:<module>.TopicPickSprite.get_TopicContainerSpriteI": "e1eb240c85568a36",
+   "topics_view:<module>.TopicsSideBar.get_TopicContainerSpriteI": "36789bb6bdcfbe57",
+   "topics_view:<module>.TopicsView.get_TopicContainerSpriteI": "39ac3ed0e2c528ed"
+  },
+  "get_UnitHidingSpriteI": {
+   "bannersprite:<module>.BannerSprite.get_UnitHidingSpriteI": "1954740623704f47"
+  },
+  "get_UnitIs_for_OOAModalI": {
+   "vc_modal:<module>.OOAModal.get_UnitIs_for_OOAModalI": "3ff4293c3576e450",
+   "vc_modal:<module>.OOAView.get_UnitIs_for_OOAModalI": "c0aadc688be26b21"
+  },
+  "get_WidgetIs": {
+   "portrait_sprite:<module>.MalStatusPortraitRootBackdropSprite.get_WidgetIs": "db274581a162eefb",
+   "widget_vector:<module>.WidgetMatrix.get_WidgetIs": "ac82244c6038e7f6",
+   "widget_vector:<module>.WidgetVector.get_WidgetIs": "b4a05ceb7456b603"
+  },
+  "get_WrappedI": {
+   "drawpad:<module>.CachedGameSprite.get_WrappedI": "cafdc989dd0e3c20",
+   "widgets:<module>.ContainerSprite.get_WrappedI": "cafdc989dd0e3c20"
+  },
+  "get_action_state": {
+   "concept_plan:<module>.UnitActionEveEleC.get_action_state": "c8e07987f12e96d5",
+   "concept_plan:<module>.UnitsPlanC.get_action_state": "8fcb3367ebff7274",
+   "concept_plan_combat:<module>.UnitsAttackedReactiveRootC.get_action_state": "64540050a1a041a7",
+   "mousecursorsprite:<module>.ScenarioMouseCursorSprite.get_action_state": "8fcb3367ebff7274",
+   "plan_event:<module>.UnitsPlanReqEvent.get_action_state": "b589dbcc923d9399",
+   "unit:<module>.Unit.get_action_state": "12d060e611591276"
+  },
+  "get_active_LdrI": {
+   "model:<module>.Model.get_active_LdrI": "b26ff986447c9916",
+   "player:<module>.Player.get_active_LdrI": "e6d029f94b5add49",
+   "portrait_sprite:<module>.PointLdrSmallPortraitSprite.get_active_LdrI": "cf578b886377a83c",
+   "unit:<module>.Unit.get_active_LdrI": "cf578b886377a83c",
+   "unitsprite:<module>.UnitSprite.get_active_LdrI": "cf578b886377a83c"
+  },
+  "get_active_SpriteIs": {
+   "drawpad:<module>.DrawPad.get_active_SpriteIs": "398e0c4079700d2d"
+  },
+  "get_active_unit_mindset_tags": {
+   "unit_rpg:<module>.UnitRPGMixIn.get_active_unit_mindset_tags": "102827a673c641eb"
+  },
+  "get_adj_HexIs": {
+   "hex:<module>.Hex.get_adj_HexIs": "3df98cc4a3851a59",
+   "unit:<module>.SubHexUnit.get_adj_HexIs": "7d8d4f360c597e5c"
+  },
+  "get_alive_USIs": {
+   "hexsprite:<module>.HexSprite.get_alive_USIs": "6ad7ca187acaacb5",
+   "hexsprite:<module>.UnitSpritesSpriteGroup.get_alive_USIs": "6ad7ca187acaacb5"
+  },
+  "get_candidate_moused_over_SpriteIs": {
+   "drawpad:<module>.DrawPad.get_candidate_moused_over_SpriteIs": "5137b0f24a348595",
+   "mapview:<module>.MapView.get_candidate_moused_over_SpriteIs": "0dda07132d0d7194"
+  },
+  "get_combat_PlanCI": {
+   "combat_display_and_hud:<module>.CombatDisplaySpriteMixIn.get_combat_PlanCI": "78594343473a54e5",
+   "combat_display_and_hud:<module>.InteractionHUD.get_combat_PlanCI": "d03fd74ce09e8823",
+   "concept_ai:<module>.OwnUnitsAttackRootC.get_combat_PlanCI": "992e3936b0e6b1e0",
+   "concept_ai_offense:<module>.OwnUnitsAssaultBestTargetC.get_combat_PlanCI": "44722bb96cf5fb96",
+   "concept_ai_offense:<module>.OwnUnitsUnBolsteredMoveToAndAssaultBestTargetC.get_combat_PlanCI": "019072b2024d55b7",
+   "concept_plan:<module>.UnitsPlanC.get_combat_PlanCI": "c315fdf7d9f3267c",
+   "concept_plan_combat:<module>.UnitsAssaultAndAdvanceC.get_combat_PlanCI": "161b005826625f38",
+   "concept_plan_combat:<module>.UnitsAttackRootC.get_combat_PlanCI": "c315fdf7d9f3267c",
+   "concept_plan_combat:<module>.UnitsAttackedReactiveRootC.get_combat_PlanCI": "039da82981ae6136",
+   "concept_plan_combat:<module>.UnitsFaceAndShoot.get_combat_PlanCI": "7cedb79520089116",
+   "concept_plan_combat:<module>.UnitsHaltAndShootC.get_combat_PlanCI": "7cedb79520089116",
+   "concept_plan_combat:<module>.UnitsMoveToAndAssaultC.get_combat_PlanCI": "44722bb96cf5fb96",
+   "concept_plan_combat:<module>.UnitsOpFireAtMovingReactiveC.get_combat_PlanCI": "1cc19f18e08bd554",
+   "concept_plan_combat:<module>.WeaponsPlanMixIn.get_combat_PlanCI": "c315fdf7d9f3267c",
+   "concept_plan_combat:<module>._UnitAttackRootEveEleC.get_combat_PlanCI": "922a990eed79debf",
+   "concept_plan_combat:<module>._UnitShootEveEleC.get_combat_PlanCI": "f1a4f07565ca0eb9",
+   "pl_concept_plan:<module>.BatteryBarrageC.get_combat_PlanCI": "a026464c4bb90d6d"
+  },
+  "get_curr_game_turn_n": {
+   "gamerecorder:<module>.GameRecorder.get_curr_game_turn_n": "48fb2826def4ca34",
+   "model:<module>.Model.get_curr_game_turn_n": "1bb147be9669e8d1",
+   "player:<module>.Player.get_curr_game_turn_n": "48fb2826def4ca34",
+   "tac_scenario_model:<module>.TacScenarioModel.get_curr_game_turn_n": "3545f90dc25a180e",
+   "unit:<module>.Unit.get_curr_game_turn_n": "48fb2826def4ca34"
+  },
+  "get_curr_image_style_ext": {
+   "gui:<module>.GUI.get_curr_image_style_ext": "fa2b3957f19d00df",
+   "portrait_sprite:<module>.MiniPortraitSprite.get_curr_image_style_ext": "96055387bf40d359",
+   "portrait_sprite:<module>.PortraitSpriteRootMixIn.get_curr_image_style_ext": "3989a78e2abeac1a",
+   "story_ink:<module>.GameCommand.get_curr_image_style_ext": "f7919ef1281906eb"
+  },
+  "get_curr_pick_val": {
+   "pick_col:<module>.PickCol.get_curr_pick_val": "028f8b4b0767297d",
+   "scrollable_pick_lists:<module>.ScrollablePickList.get_curr_pick_val": "64bbbcc6e1ad178c"
+  },
+  "get_curr_stories_folder_path": {
+   "config__conf:<module>.HG.__HG.get_curr_stories_folder_path": "5c59e4a5b4c90980",
+   "images_seen:<module>.ImagesSeen.get_curr_stories_folder_path": "d9da490ff9111aed",
+   "story_events_from_ink:<module>.InkToStoryEventsConverter.get_curr_stories_folder_path": "d9da490ff9111aed",
+   "story_ink:<module>.GameCommand.get_curr_stories_folder_path": "93fe76af5c2e3766",
+   "story_ink:<module>.StoryInk.get_curr_stories_folder_path": "d9da490ff9111aed",
+   "story_parse_ink:<module>.InkParser.get_curr_stories_folder_path": "d9da490ff9111aed",
+   "storyteller:<module>.StoryTeller.get_curr_stories_folder_path": "d9da490ff9111aed",
+   "unit_mindsets_gui:<module>.UnitMindSetDiamondMouseOverBackdropSprite.get_curr_stories_folder_path": "e73ed7fbd1ebe4cb",
+   "unitsprite:<module>.UnitSprite.get_curr_stories_folder_path": "d9da490ff9111aed",
+   "util__gt_scan_for_nu_ink_and_recompile:<module>.ScanForNuInk.get_curr_stories_folder_path": "d9da490ff9111aed"
+  },
+  "get_enemy_name_for_user": {
+   "unit:<module>.Unit.get_enemy_name_for_user": "8ff9cd027c6baed9",
+   "unitsprite:<module>.UnitSprite.get_enemy_name_for_user": "0d77d691ebf1ce33"
+  },
+  "get_facing": {
+   "unit:<module>.Unit.get_facing": "51d6a8fa0e76b1ab",
+   "unitsprite:<module>.UnitSprite.get_facing": "9207d40433702aa7"
+  },
+  "get_fail_txt": {
+   "chkresult:<module>.AimedFireLegalTargetChkResult.get_fail_txt": "e78715e13edced25",
+   "chkresult:<module>.AvailableChkResult.get_fail_txt": "cc11ec7ad5d99882",
+   "chkresult:<module>.BatteryResponseChk.get_fail_txt": "fd40b71025dfb565",
+   "chkresult:<module>.CCAvailableChkResult.get_fail_txt": "65db3b0437aa19a1",
+   "chkresult:<module>.FiringCapableStateChkResult.get_fail_txt": "02757d0c8714138d",
+   "chkresult:<module>.OwnHexChkResult.get_fail_txt": "252fed0b3b9feb3b",
+   "chkresult:<module>.PathExistsChkResult.get_fail_txt": "ffbf1ea5d8d45707",
+   "chkresult:<module>.StillInHexChkResult.get_fail_txt": "d6e304c792c0f04c",
+   "chkresult:<module>.SufficientAPsChkResult.get_fail_txt": "546e190ae123f4a4",
+   "chkresult:<module>.SufficientAmmoChkResult.get_fail_txt": "093003f93cbaf358",
+   "chkresult:<module>.SufficientOrdersNChkResult.get_fail_txt": "615beb0875157501",
+   "chkresult:<module>.UnitsProbableChkResult.get_fail_txt": "50fdda91f4043fcd",
+   "chkresult:<module>.WpnInRangeChkResult.get_fail_txt": "d201d6353c49ef86",
+   "gt_object:<module>.ChkResultMixIn.get_fail_txt": "5497751b6f9677ca",
+   "vcs:<module>.VC.get_fail_txt": "643f0a0ceb7c8ee8"
+  },
+  "get_final_game_turn_n": {
+   "tac_scenario_model:<module>.TacScenarioModel.get_final_game_turn_n": "9cdb65ed298f5d3e"
+  },
+  "get_final_user_txt": {
+   "forms:<module>.TextInputBox.get_final_user_txt": "5a72e8a6c09e3417",
+   "forms:<module>.TextInputView.get_final_user_txt": "5a72e8a6c09e3417",
+   "widgets:<module>.FilenameTextInputField.get_final_user_txt": "578b86fd6f23025a",
+   "widgets:<module>.TextInputField.get_final_user_txt": "6aebce3ba2c2c7f3"
+  },
+  "get_fow_status": {
+   "unit_fow:<module>.UnitFowMixIn.get_fow_status": "310197c73e914bb5"
+  },
+  "get_hotkey_name_for_user": {
+   "mapview:<module>.TurnStatusDisplayButton.get_hotkey_name_for_user": "1bb147be9669e8d1",
+   "pl_main_inter_scenario_view:<module>.PLMainInterScenarioButtonRoot.get_hotkey_name_for_user": "1bb147be9669e8d1",
+   "widgets:<module>.ButtonMixIn.get_hotkey_name_for_user": "68f7303f9b30a7a4"
+  },
+  "get_human_PlayerI": {
+   "model:<module>.ScenarioModelRoot.get_human_PlayerI": "ac103cfc9614c24a"
+  },
+  "get_immediate_OrgI": {
+   "unit:<module>.Unit.get_immediate_OrgI": "0ecf87b835460408",
+   "unitsprite:<module>.UnitSprite.get_immediate_OrgI": "9c0f7b1fad286953"
+  },
+  "get_immediate_org_name_for_user": {
+   "orgs:<module>.Org.get_immediate_org_name_for_user": "4046c00ea83636fc"
+  },
+  "get_initial_arg_vals": {
+   "story_ink:<module>.GameCommand.get_initial_arg_vals": "92edd3e6f410808c"
+  },
+  "get_last_saved_game_foldername": {
+   "pl_save_game:<module>.get_last_saved_game_foldername": "42329b8ca51f8025"
+  },
+  "get_map_xy": {
+   "concept_for_storyteller:<module>.HexAdjTestPC.get_map_xy": "89f51a0d45d60afa",
+   "gamesprite:<module>.AboveMapSprite.get_map_xy": "fe014f35a6039bba",
+   "hex:<module>.Hex.get_map_xy": "6b677370032c3357",
+   "hexsprite:<module>.HexSprite.get_map_xy": "6b677370032c3357",
+   "model_object:<module>.AboveMapObject.get_map_xy": "065d8740e2e94130",
+   "model_object:<module>.SubHexObject.get_map_xy": "b10640adb09ee5fe",
+   "subhexsprite:<module>.SubHexSprite.get_map_xy": "733e4c47454fb863",
+   "unit:<module>.Unit.get_map_xy": "065d8740e2e94130"
+  },
+  "get_name_and_rank_for_user": {
+   "unit:<module>.Unit.get_name_and_rank_for_user": "5e92c7edaeec684d"
+  },
+  "get_pass_txt": {
+   "chkresult:<module>.BatteryResponseChk.get_pass_txt": "884c6c5da2c7409d",
+   "chkresult:<module>.FiringCapableStateChkResult.get_pass_txt": "95dfbd3051d438b5",
+   "chkresult:<module>.SufficientAmmoChkResult.get_pass_txt": "2b581bc26bb8c527",
+   "chkresult:<module>.UnitsProbableChkResult.get_pass_txt": "225f905ea0e39585",
+   "gt_object:<module>.ChkResultMixIn.get_pass_txt": "9ff76807d601b942",
+   "vcs:<module>.VC.get_pass_txt": "643f0a0ceb7c8ee8"
+  },
+  "get_permit_fire_condition": {
+   "unit_combat:<module>.UnitCombatMixIn.get_permit_fire_condition": "b2540386850482f7"
+  },
+  "get_probability_n": {
+   "bannersprite:<module>.DonutForeGroundSprite.get_probability_n": "51a4df2cc2652537",
+   "bannersprite:<module>.DonutSprite.get_probability_n": "001e995ea34b5874",
+   "bannersprite:<module>.ProbabilitySubSprite.get_probability_n": "454e7fe8051eb0f3"
+  },
+  "get_rank_n": {
+   "orgs:<module>.Org.get_rank_n": "6cfdce706fd8eb4c",
+   "unit:<module>.Unit.get_rank_n": "c4d922b520d59415"
+  },
+  "get_raw_AttackIs": {
+   "concept_plan:<module>.UnitsPlanC.get_raw_AttackIs": "de4f0b8b05de17a3",
+   "concept_plan_combat:<module>.UnitsAttackRootC.get_raw_AttackIs": "76505359192cef30",
+   "pl_concept_plan:<module>.LdrPlanCMixIn.get_raw_AttackIs": "1bb147be9669e8d1"
+  },
+  "get_revealed_UnitIs": {
+   "hex:<module>.Hex.get_revealed_UnitIs": "5006a321c3ae2898"
+  },
+  "get_sample_AttackerI": {
+   "bannersprite:<module>.CombatConditionsCol.get_sample_AttackerI": "7318e4dec5f48bec"
+  },
+  "get_sample_TargetI": {
+   "bannersprite:<module>.CombatConditionBackdropSprite.get_sample_TargetI": "1d3151e6cab84cb6",
+   "bannersprite:<module>.CombatConditionMessage.get_sample_TargetI": "6d98328fd0bbc149",
+   "bannersprite:<module>.CombatConditionsCol.get_sample_TargetI": "8b7756b895e58d31",
+   "chkresult:<module>.UnitsActionChkResult.get_sample_TargetI": "49400266aa0d18c5",
+   "combat_display_and_hud:<module>.InteractionHUD.get_sample_TargetI": "f823326c2e3f14d9",
+   "concept_plan:<module>.UnitsPlanC.get_sample_TargetI": "1bca674bb282c3ea",
+   "pl_concept_plan:<module>._LdrByTheBookEveEleC.get_sample_TargetI": "0193eba088a87041"
+  },
+  "get_scen_filename": {
+   "campaign:<module>.Campaign.get_scen_filename": "e1521f80e2bd956c",
+   "scenario_descrip:<module>.ScenarioDescripRoot.get_scen_filename": "bf7e81fe0f1ffd76"
+  },
+  "get_scens_folder_name": {
+   "campaign:<module>.Campaign.get_scens_folder_name": "1ff5e56646758945"
+  },
+  "get_selected_USIs": {
+   "mapview:<module>.MapView.get_selected_USIs": "cf34dab4226799d3",
+   "pl_controller:<module>.PLTacControllerMap.get_selected_USIs": "5ce325b9791cb965",
+   "unitsprite:<module>.UnitSprite.get_selected_USIs": "ff7b4dcb0fd94cbd"
+  },
+  "get_selected_USIs_HSI": {
+   "mapview:<module>.MapView.get_selected_USIs_HSI": "a723c5b455e4ed21"
+  },
+  "get_special_action_state": {
+   "unitsprite:<module>.UnitSpecialActionButton.get_special_action_state": "cca9daf6e70a8c90",
+   "unitsprite:<module>.UnitSpecialActionsRow.get_special_action_state": "cca9daf6e70a8c90",
+   "unitsprite:<module>.UnitSprite.get_special_action_state": "c242467ee94ea8bc"
+  },
+  "get_surround_HSIs": {
+   "hexsprite:<module>.HexSprite.get_surround_HSIs": "e0972dcb9abba283",
+   "mapview:<module>.MapView.get_surround_HSIs": "216a099319945754"
+  },
+  "get_terrain_keys": {
+   "hex:<module>.Hex.get_terrain_keys": "99b51361bdeee6bb",
+   "hexsprite:<module>.HexSprite.get_terrain_keys": "deb6b859eca89294"
+  },
+  "get_title_txt": {
+   "gt_object:<module>.ChkResultMixIn.get_title_txt": "db60cbd0fefbc794",
+   "messagesprite:<module>.MessageSprite.get_title_txt": "d0559fc1009eeefd",
+   "messagesprite:<module>.TitleBarSprite.get_title_txt": "07ed8204c050eb4e",
+   "modal_interface:<module>.ModalInterface.get_title_txt": "d0559fc1009eeefd"
+  },
+  "get_unit_mindset_level_n": {
+   "unit_mindsets_gui:<module>.UnitMindSetDiamondRootSprite.get_unit_mindset_level_n": "d62592b4dffeeb99",
+   "unit_mindsets_gui:<module>.UnitMindSetIconRootSprite.get_unit_mindset_level_n": "803a0f3b608b863d",
+   "unit_mindsets_model:<module>.UnitMindSetRoot.get_unit_mindset_level_n": "bc7f5341a74774e3",
+   "unit_rpg:<module>.UnitRPGMixIn.get_unit_mindset_level_n": "9070a206860c190a"
+  },
+  "get_verbose_txt": {
+   "messagesprite_unit:<module>.MessageMoveOverUnitSprite.get_verbose_txt": "3b6a4f79ed27a94a",
+   "messagesprite_unit_attrs:<module>.OrdersNChangeSprite.get_verbose_txt": "9e23da4430e96c7d",
+   "messagesprite_unit_attrs:<module>.UnitTiredChangeSprite.get_verbose_txt": "3be7a8745a2bafda"
+  },
+  "get_waypoint_HSIs": {
+   "mapview:<module>.MapView.get_waypoint_HSIs": "1ea3bbf0c4c9ebd6"
+  },
+  "gt_key_name": {
+   "gt_pygame:<module>.gt_key_name": "6c6e9721bbdbb1ee"
+  },
+  "hard_AttackI_by_WpnI_p": {
+   "combat:<module>.AttackObject.hard_AttackI_by_WpnI_p": "413b56e423f9167b"
+  },
+  "hidden_p": {
+   "unit_fow:<module>.UnitFowMixIn.hidden_p": "affcb76c0ca34438"
+  },
+  "hide_UnitInfoDisplayI": {
+   "unitsprite:<module>.UnitSprite.hide_UnitInfoDisplayI": "eaa219c22e8bc486"
+  },
+  "human_owned_p": {
+   "unit:<module>.Unit.human_owned_p": "88813b156e99f2bd"
+  },
+  "human_p": {
+   "player:<module>.Player.human_p": "adcca97687f496fc"
+  },
+  "immersive_hidden_bark_p": {
+   "unitsprite:<module>.UnitSprite.immersive_hidden_bark_p": "3ef0fe5443b1d103"
+  },
+  "inactive_p": {
+   "unit:<module>.Unit.inactive_p": "4547dce2f74baae8",
+   "unit_mindsets_gui:<module>.UnitMindSetDiamondRootSprite.inactive_p": "0cf2ec22d6f58dec",
+   "unit_mindsets_model:<module>.UnitMindSetRoot.inactive_p": "740209cc7784a262"
+  },
+  "init_sentry_sdk": {
+   "util__boc_report__crash_reporter:<module>.init_sentry_sdk": "abcd3dc8ddc6dc86"
+  },
+  "legal_move_p": {
+   "mapview:<module>.MapView.legal_move_p": "1e9edb24417d6672"
+  },
+  "lkup_InterfaceCl_by_filename_ext": {
+   "gameengine:<module>.GameEngine.lkup_InterfaceCl_by_filename_ext": "64b450ce98a9cb1d",
+   "tests__testlib:<module>.IntTC.lkup_InterfaceCl_by_filename_ext": "ea320289266cd7e8"
+  },
+  "lkup_action_state": {
+   "unitsprite:<module>.UnitSprite.lkup_action_state": "bffd79dcfabfcbb1"
+  },
+  "lkup_intrinsic_cover_name": {
+   "hex:<module>.Hex.lkup_intrinsic_cover_name": "54a151a55c815647"
+  },
+  "lkup_net_cover_name_rel_to_attacking_UnitI": {
+   "unit:<module>.SubHexUnit.lkup_net_cover_name_rel_to_attacking_UnitI": "2915a2fb754cc297"
+  },
+  "lkup_psy_name_by_morale_n": {
+   "unit_rpg:<module>.UnitRPGMixIn.lkup_psy_name_by_morale_n": "2f420aad77af37a6"
+  },
+  "lkup_scen_splash_info": {
+   "scenario_and_cam_setup:<module>.TacScenAndCamSetupModelMixIn.lkup_scen_splash_info": "2ec0c8f32c1a8a51"
+  },
+  "lkup_vps": {
+   "objective:<module>.MapObjective.lkup_vps": "75a13fa007a2205e"
+  },
+  "load_fmod_dlls": {
+   "sound:<module>.FMOD_Sys.load_fmod_dlls": "daef169e6e064c72"
+  },
+  "load_scen_descrip": {
+   "campaign:<module>.Campaign.load_scen_descrip": "6ee4a7dfbaf314f1"
+  },
+  "marker_showing_p": {
+   "hexsprite:<module>.HexSprite.marker_showing_p": "f3f4fce2e758e498",
+   "hexspritemarkers:<module>.HexSpriteMarker.marker_showing_p": "c825452ef220991c"
+  },
+  "pay_cost_for_p": {
+   "aid_view:<module>.EditButtonSprite.pay_cost_for_p": "f44f391881dca25f"
+  },
+  "player_character_p": {
+   "unit:<module>.Unit.player_character_p": "7e4a6b83633871ff",
+   "unitsprite:<module>.UnitSprite.player_character_p": "0323d03707912716"
+  },
+  "pop_report_message": {
+   "util__boc_report__report:<module>.pop_report_message": "c93a1803c76eede5"
+  },
+  "poss_p": {
+   "concept_plan:<module>.UnitsPlanC.poss_p": "2e0210f2301a691c"
+  },
+  "preview_action": {
+   "pl_unitsprite:<module>.BolsterActionButton.preview_action": "eb44d3af184b0238",
+   "unitsprite:<module>.UnitSpecialActionButton.preview_action": "c003a7489874e2c7"
+  },
+  "primary_game_turn_might_be_done_if_pass_p": {
+   "mapview:<module>.TurnStatusDisplayButton.primary_game_turn_might_be_done_if_pass_p": "be1c0b2ee24ab9eb"
+  },
+  "process_key": {
+   "controller:<module>.ControllerMap.process_key": "04395b176387064f",
+   "forms:<module>.TextInputControllerMap.process_key": "97e6cc74e8f3d3ae",
+   "pl_controller:<module>.PLTacControllerMap.process_key": "3430c53a037eeda0",
+   "story_ink:<module>.ChoiceModalControllerMap.process_key": "c099e15577b44711"
+  },
+  "register_ListenerI": {
+   "eventmanager:<module>.EventManager.register_ListenerI": "62ae2edaaba93c68"
+  },
+  "restore_firefight_conditions": {
+   "concept_ai:<module>.AIBolsteredAttkMixIn.restore_firefight_conditions": "c2c54db161b3246c",
+   "concept_plan:<module>.UnitsPlanC.restore_firefight_conditions": "60ecf53cf7b8fb9d",
+   "concept_plan_combat:<module>.UnitsMoveToAndAssaultC.restore_firefight_conditions": "3a5f31b2afc49cd3"
+  },
+  "selectable_p": {
+   "character_sheet:<module>.PickMedallionInsigniaMixIn.selectable_p": "0d26418a32ce0f0d",
+   "gt_object:<module>.GT_Object.selectable_p": "27075ffecb91c36c",
+   "portrait_sprite:<module>.MiniPortraitSprite.selectable_p": "a7852088370679ef",
+   "portrait_sprite:<module>.PortraitRootSprite.selectable_p": "135281417bc29086",
+   "unitsprite:<module>.UnitSprite.selectable_p": "639548c60d742e17",
+   "widgets:<module>.IndicatorRootMixIn.selectable_p": "f74fcd05b3401990"
+  },
+  "send_crash_package": {
+   "util__boc_report__crash_reporter:<module>.send_crash_package": "beeb95752e717bee"
+  },
+  "set_fmod_core_system": {
+   "sound:<module>.FMOD_Sys.set_fmod_core_system": "e80f29b4708ca140"
+  },
+  "set_value": {
+   "config__conf:<module>.HG.__HG.set_value": "f1f506e6104dd53f"
+  },
+  "shoot_poss_any_TargetI_p": {
+   "unit:<module>.Unit.shoot_poss_any_TargetI_p": "72cff9acc5f387d5"
+  },
+  "show_HidingSpriteI_p": {
+   "bannersprite:<module>.UnitHidingSprite.show_HidingSpriteI_p": "95027155a96614c1"
+  },
+  "show_UnitInfoDisplayI": {
+   "unitsprite:<module>.UnitSprite.show_UnitInfoDisplayI": "ad6cc38d7fe5a4f6"
+  },
+  "show_map_xy_p": {
+   "gui:<module>.TacScenarioGUI.show_map_xy_p": "82afc942535bd46a"
+  },
+  "showing_visible_p": {
+   "hexsprite:<module>.HexSprite.showing_visible_p": "4561523d743407cc"
+  },
+  "smoke_p": {
+   "concept_plan_combat:<module>.UnitsAttackPreMixIn.smoke_p": "64d4573521b1b92c",
+   "pl_concept_plan:<module>._UnitBarrageEveEleC.smoke_p": "727c9b686ece5630",
+   "pl_hex:<module>.PLHex.smoke_p": "b63309288e4ea853"
+  },
+  "spent_p": {
+   "unit:<module>.Unit.spent_p": "c60fb31b11723a89",
+   "unitsprite:<module>.UnitSprite.spent_p": "aedb7e53ff199c5a"
+  },
+  "submit_bug_report": {
+   "gameengine:<module>.GameEngine.submit_bug_report": "3c2bcaa1c08fbef0",
+   "pl_controller:<module>.PLTacControllerMap.submit_bug_report": "4625e5e2296ba903"
+  },
+  "targeted_by_friendly_support_p": {
+   "pl_hex:<module>.PLHex.targeted_by_friendly_support_p": "a8f11bc80ff5f39a"
+  },
+  "tired_p": {
+   "unit:<module>.Unit.tired_p": "15820b5238fe5cc4",
+   "unitsprite:<module>.UnitSprite.tired_p": "45ddf2e3dfb12af2"
+  },
+  "update_history_txt": {
+   "story_ink:<module>.HistorySprite.update_history_txt": "8c25dd257eb899af",
+   "story_ink:<module>.TextBoxCommandTextBox.update_history_txt": "199514e65057ba2e"
+  },
+  "update_moused_over_HSI": {
+   "mapview:<module>.MapView.update_moused_over_HSI": "898efe30633b1dec"
+  },
+  "window_size_min_p": {
+   "gamedisplay:<module>.Py_GameDisplay.window_size_min_p": "5e876223082d7185"
+  }
+ },
+ "python": "3.15",
+ "release": "1.1.46"
+}

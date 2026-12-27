@@ -1,0 +1,24 @@
+{
+  "manifestVersion": 1,
+  "id": "burden-of-command-access",
+  "name": "Burden of Command Access",
+  "description": "Burden of Command for blind players, with the screen reader NVDA. Everything is done by key: the story, the menus, the letters and papers and the battlefield are read out in speech and braille. F1 tells at any moment which keys work.",
+  "authors": ["aradix85"],
+  "license": "MIT",
+  "game": "burden-of-command",
+  "platforms": ["windows/x64"],
+  "distributions": { "steam": "supported" },
+  "install": [
+    { "step": "extract-archive", "routes": [{ "from": "**", "to": "${gameDir}" }] },
+    {
+      "step": "expect",
+      "checks": [
+        { "fileExists": "${gameDir}/socks.py", "message": "The download does not hold the mod." },
+        { "fileExists": "${gameDir}/BurdenOfCommandAccess/plugin.py", "message": "The download does not hold the mod." }
+      ]
+    }
+  ],
+  "launch": [
+    { "step": "open-url", "url": "steam://rungameid/${steam.appId}" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "manifestVersion": 1,
+  "kind": "game",
+  "id": "burden-of-command",
+  "name": "Burden of Command",
+  "detect": {
+    "steam": { "appId": 887490, "dirName": "Burden of Command" },
+    "markers": ["BoC.exe"]
+  },
+  "userData": {
+    "windows": "${gameDir}/saved games"
+  }
+}

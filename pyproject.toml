@@ -1,0 +1,32 @@
+[project]
+name = "boc-access"
+version = "0.1.0"
+description = "NVDA accessibility layer for Burden of Command"
+requires-python = ">=3.12"
+
+# Anything that reads or imports the game's bytecode has to run under the Python the game bundles:
+# start it with mod\start\start.exe. Pure logic, such as the NVDA seam, runs under any Python.
+
+[dependency-groups]
+dev = ["ruff", "pytest"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["decompiled"]
+
+[tool.ruff.lint]
+# Only what catches a real mistake. Pyflakes, pycodestyle errors, bugbear and comprehensions.
+# UP and SIM are deliberately absent: they would rewrite a hundred working lines of percent
+# formatting and short-script file handling for a style opinion, and churn is its own risk.
+select = ["F", "E", "W", "B", "C4"]
+# E501: long lines in docstrings are not worth a fight.
+# E402: the probes set sys.path before importing a sibling on purpose; that is the design.
+ignore = ["E501", "E402"]
+
+[tool.ruff.lint.per-file-ignores]
+# The tools are scripts, not a library.
+"tools/*.py" = ["T201"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

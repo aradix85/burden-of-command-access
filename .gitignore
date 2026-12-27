@@ -1,0 +1,17 @@
+# What is the developer's is never shared: the layer ships our code only.
+decompiled/
+
+# Read from the game files and rebuilt on demand.
+map/
+
+__pycache__/
+*.pyc
+
+# Written by mod/start/start.exe on every run: it names where the game is on this machine.
+mod/start/start._pth
+
+# The recogniser of tools/fetch_ocria.py: 100 MB, not ours, and fetched again at will.
+mod/ocria/
+
+# What tools/pack.py makes for a release.
+dist/

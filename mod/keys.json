@@ -1,0 +1,51 @@
+{
+  "anywhere": {
+    "f1": "keys",
+    "f3": "buttons",
+    "f4": "manual",
+    "left ctrl": "silence",
+    "right ctrl": "silence"
+  },
+  "on a screen": {
+    "down": "next option",
+    "up": "previous option",
+    "home": "first option",
+    "end": "last option",
+    "return": "choose",
+    "left": "less",
+    "right": "more",
+    "page down": "next page",
+    "page up": "previous page",
+    "escape": "back"
+  },
+  "on the battlefield": {
+    "up": "north",
+    "down": "south",
+    "left": "west",
+    "right": "east",
+    "home": "to unit",
+    "return": "act",
+    "shift return": "act there",
+    ".": "next place",
+    ",": "previous place",
+    "shift .": "next kind",
+    "shift ,": "previous kind",
+    "d": "hex",
+    "s": "card",
+    "q": "field",
+    "w": "fire",
+    "x": "attack",
+    "o": "orders",
+    "l": "rest",
+    "space": "end round"
+  },
+  "in a list": {
+    "down": "next",
+    "up": "previous",
+    "home": "first",
+    "end": "last",
+    "return": "pick",
+    "right": "tell",
+    "escape": "close"
+  }
+}
